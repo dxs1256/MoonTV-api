@@ -226,6 +226,56 @@ ok("check.load_sources 读到 disabled=True",
 ok("未标记的源 disabled 为 False",
    _loaded["norm1"]["disabled"] is False, str(_loaded.get("norm1")))
 
+print("=== 12. 逐源进度输出 ===")
+_l1 = check.format_result_line(1, 25, {
+    "name": "测试源", "disabled": False, "success": True,
+    "searchStatus": "✅", "latency_ms": 120, "items": 8})
+ok("成功源日志含序号", "[ 1/25]" in _l1, _l1)
+ok("成功源日志含延迟", "120ms" in _l1, _l1)
+ok("成功源日志含条数", "8 条" in _l1, _l1)
+ok("成功源日志含名称", "测试源" in _l1, _l1)
+
+_l2 = check.format_result_line(2, 25, {
+    "name": "坏源", "disabled": False, "success": False,
+    "searchStatus": "❌", "latency_ms": 0, "items": 0})
+ok("失败源日志标记 ❌", "❌" in _l2, _l2)
+ok("失败源日志说明原因", "健康检测失败" in _l2, _l2)
+
+_l2b = check.format_result_line(2, 25, {
+    "name": "搜索无结果源", "disabled": False, "success": True,
+    "searchStatus": "无结果", "latency_ms": 800, "items": 20})
+ok("健康但搜索未命中标记 ⚠️", "⚠️" in _l2b, _l2b)
+ok("健康但搜索未命中不误标 ✅", "✅" not in _l2b, _l2b)
+ok("⚠️ 行仍显示延迟与条数", "800ms" in _l2b and "20 条" in _l2b, _l2b)
+
+_l3 = check.format_result_line(3, 25, {
+    "name": "禁用源", "disabled": True, "success": False,
+    "searchStatus": "无法搜索", "latency_ms": 0, "items": 0})
+ok("禁用源日志标记 🚫", "🚫" in _l3, _l3)
+ok("禁用源日志说明跳过", "跳过检测" in _l3, _l3)
+
+# run_checks 逐条输出：mock 掉网络，捕获 stdout
+_buf = io.StringIO()
+_srcs = [
+    {"key": "s1", "name": "源一", "api": "https://a.com/api", "detail": "-",
+     "disabled": False, "adult": False},
+    {"key": "s2", "name": "源二", "api": "https://b.com/api", "detail": "-",
+     "disabled": False, "adult": False},
+    {"key": "s3", "name": "源三", "api": "https://c.com/api", "detail": "-",
+     "disabled": True, "adult": False},
+]
+with mock.patch.object(check, "health_check", return_value=(True, {"latency_ms": 50, "items": 3})), \
+     mock.patch.object(check, "search_test", return_value="✅"), \
+     mock.patch("sys.stdout", _buf):
+    _res = check.run_checks(_srcs, "独自等待")
+_out = _buf.getvalue()
+_lines = [l for l in _out.splitlines() if l.startswith("[")]
+ok("每个源输出一行进度", len(_lines) == 3, f"实际 {len(_lines)} 行: {_lines}")
+ok("输出含 1/3 序号", "[ 1/3]" in _out, _out[:200])
+ok("输出含 3/3 序号", "[ 3/3]" in _out, _out[:200])
+ok("run_checks 仍返回全部结果", len(_res) == 3, str(list(_res.keys())))
+ok("禁用源也在结果中", _res["s3"]["disabled"] is True)
+
 print()
 print(f"=== 结果: PASS {PASS} / FAIL {FAIL} ===")
 sys.exit(1 if FAIL else 0)

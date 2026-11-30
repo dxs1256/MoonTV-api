@@ -21,7 +21,8 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor, as_completed, wait, FIRST_EXCEPTION
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import TimeoutError as FuturesTimeoutError
 from datetime import datetime, timezone, timedelta
 
 from common import BASE_DIR, CONFIG_PATH, HISTORY_START, HISTORY_END
@@ -156,8 +157,27 @@ def load_history():
         return extract_history(f.read()) or []
 
 
+def log(msg):
+    """实时输出（CI 日志需要 flush 才能流式可见）。"""
+    print(msg, flush=True)
+
+
+def format_result_line(idx, total, r):
+    """把单条检测结果格式化成一行日志。"""
+    prefix = f"[{idx:>2}/{total}]"
+    if r["disabled"]:
+        return f"{prefix} 🚫 {r['name']}  已禁用，跳过检测"
+    if not r["success"]:
+        return (f"{prefix} ❌ {r['name']}  健康检测失败"
+                f"（{r['searchStatus']}）")
+    # 健康通过：按搜索状态选图标 ✅ / ⚠️
+    icon = "✅" if r["searchStatus"] == "✅" else "⚠️"
+    return (f"{prefix} {icon} {r['name']}  延迟 {r['latency_ms']}ms · "
+            f"返回 {r['items']} 条 · 搜索 {r['searchStatus']}")
+
+
 def run_checks(sources, keyword):
-    """并发执行全部源的健康 + 搜索检测，带全局超时保护。"""
+    """并发执行全部源的健康 + 搜索检测，逐条实时输出进度。"""
     def task(src):
         if src["disabled"]:
             return {**src, "success": False, "searchStatus": "无法搜索",
@@ -167,34 +187,44 @@ def run_checks(sources, keyword):
         return {**src, "success": ok, "searchStatus": search,
                 "latency_ms": detail["latency_ms"], "items": detail["items"]}
 
+    total = len(sources)
     results = {}
     futures = {}
+    idx = 0
+
     with ThreadPoolExecutor(max_workers=CONCURRENT_LIMIT) as pool:
         try:
             for src in sources:
                 futures[pool.submit(task, src)] = src
-            done, _ = wait(futures, timeout=GLOBAL_TIMEOUT_S,
-                           return_when=FIRST_EXCEPTION)
-            for fut in done:
+
+            # 逐条完成即打印，保证 CI 日志实时可见
+            for fut in as_completed(futures, timeout=GLOBAL_TIMEOUT_S):
                 src = futures[fut]
                 try:
-                    results[src["key"]] = fut.result()
+                    r = fut.result()
                 except Exception as exc:
-                    results[src["key"]] = {**src, "success": False,
-                                           "searchStatus": str(exc),
-                                           "latency_ms": 0, "items": 0}
-            # 全局超时：未完成的源标记为失败，并取消其 future
+                    r = {**src, "success": False, "searchStatus": str(exc),
+                         "latency_ms": 0, "items": 0}
+                results[src["key"]] = r
+                idx += 1
+                log(format_result_line(idx, total, r))
+
+        except FuturesTimeoutError:
+            log(f"⚠️ 全局超时 {GLOBAL_TIMEOUT_S}s，未完成的源记为失败")
+        except Exception as exc:
+            log(f"⚠️ 检测过程异常: {exc}")
+        finally:
+            # 兜底：未完成/被取消的源补一条日志，避免静默丢失
             for fut, src in futures.items():
-                if src["key"] not in results:
-                    fut.cancel()
-                    results[src["key"]] = {**src, "success": False,
-                                           "searchStatus": "全局超时",
-                                           "latency_ms": 0, "items": 0}
-        except Exception:
-            for src in sources:
-                results.setdefault(src["key"], {**src, "success": False,
-                                                "searchStatus": "检测异常",
-                                                "latency_ms": 0, "items": 0})
+                if src["key"] in results:
+                    continue
+                fut.cancel()
+                r = {**src, "success": False, "searchStatus": "全局超时",
+                     "latency_ms": 0, "items": 0}
+                results[src["key"]] = r
+                idx += 1
+                log(format_result_line(idx, total, r))
+
     return results
 
 
@@ -310,9 +340,15 @@ def write_report(history, stats, keyword, now_str):
 
 
 def main():
+    start_ts = time.monotonic()
     warn_duplicates()
     sources = load_sources()
-    print(f"⏳ 正在检测 {len(sources)} 个源（关键词: {SEARCH_KEYWORD}）...")
+    enabled = sum(1 for s in sources if not s["disabled"])
+    log(f"⏳ 正在检测 {len(sources)} 个源（关键词: {SEARCH_KEYWORD}，"
+        f"并发 {CONCURRENT_LIMIT}，超时 {TIMEOUT_MS}ms，重试 {MAX_RETRY} 次）...")
+    if enabled != len(sources):
+        log(f"   其中 {len(sources) - enabled} 个已禁用，跳过检测")
+    log("")
 
     today_results = run_checks(sources, SEARCH_KEYWORD)
 
@@ -339,7 +375,7 @@ def main():
         alive_apis = {normalize_api(s["api"]) for s in sources if s["api"]}
         history, pruned = prune_orphan_history(history, alive_keys, alive_apis)
         if pruned:
-            print(f"🧹 已清理 {pruned} 条孤儿历史记录（源已从 sources.json 删除）")
+            log(f"🧹 已清理 {pruned} 条孤儿历史记录（源已从 sources.json 删除）")
 
     stats = compute_stats(sources, history, today_results)
 
@@ -349,8 +385,15 @@ def main():
     ok = sum(1 for s in stats.values() if s["status"] == "✅")
     warn = sum(1 for s in stats.values() if s["status"] == "⚠️")
     bad = sum(1 for s in stats.values() if s["status"] in ("❌", "🚨"))
-    print(f"📄 报告已生成: {REPORT_PATH}")
-    print(f"📊 统计: ✅ {ok} | ⚠️ {warn} | ❌/🚨 {bad}")
+    skip = sum(1 for s in stats.values() if s["status"] == "🚫")
+    elapsed = time.monotonic() - start_ts
+
+    log("")
+    log("─" * 60)
+    log(f"📄 报告已生成: {REPORT_PATH}")
+    log(f"📊 统计: ✅ {ok} | ⚠️ {warn} | ❌/🚨 {bad}"
+        + (f" | 🚫 {skip}" if skip else ""))
+    log(f"⏱️ 总耗时: {elapsed:.1f}s（并发 {CONCURRENT_LIMIT}）")
 
 
 if __name__ == "__main__":
