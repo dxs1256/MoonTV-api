@@ -62,6 +62,12 @@ python add.py --name "源名称" --api "https://example.com/api.php/provide/vod"
 
 # api 已存在时强制添加
 python add.py --name "源名称" --api "..." --force
+
+# 添加为禁用状态（跳过检测）
+python add.py --name "源名称" --api "..." --disabled
+
+# 标记为成人内容源
+python add.py --name "源名称" --api "..." --adult
 ```
 
 脚本会校验 `name` 和 `api`（必须是合法 http/https 地址）、按站点域名生成唯一 key、api 重复时默认拒绝。添加后提交，GitHub Actions 会在下次定时运行时检测并更新健康版；也可先本地运行 `python check.py && python generate.py` 立即验证。
@@ -83,6 +89,10 @@ python add.py --name "源名称" --api "..." --force
 | `name` | 是 | 显示名称 |
 | `api` | 是 | `provide/vod` 接口地址 |
 | `detail` | 否 | 站点主页，用于报告中生成链接 |
+| `disabled` | 否 | 设为 `true` 时跳过检测，报告中标记 🚫 |
+| `adult` | 否 | 设为 `true` 时标记为成人内容源 |
+
+命令行添加时可用 `--disabled` / `--adult` 直接写入这两个字段，无需手动编辑 JSON。
 
 ## 重复检测
 
@@ -182,13 +192,15 @@ Base58 编码与 `bs58` 完全一致。
 - `report.md` 不存在时跳过健康版生成
 - 新加入、尚未检测过的源不会进入健康版，直到下一次检测
 - 默认只要健康检测通过即算通过；如需搜索也命中，在 `config.json` 设 `require_search_pass: true`（或用环境变量 `MOONTV_REQUIRE_SEARCH_PASS=true`），无需改源码
+- 还可叠加质量门槛：`min_items`（返回条数下限）、`max_latency_ms`（响应延迟上限），未达标同样不进健康版
+- `disabled: true` 的源不参与检测，也不会进入健康版
 
 ## 状态说明
 
 | 状态 | 含义 |
 |------|------|
 | ✅ | 健康检测通过，搜索命中 |
-| ⚠️ | 健康检测通过，但搜索无结果/不匹配 |
+| ⚠️ | 健康检测通过，但搜索无结果 / 不匹配 / 搜索接口异常 |
 | ❌ | 健康检测失败 |
-| 🚨 | 连续 3 天检测失败 |
-| 🚫 | 已禁用，跳过检测 |
+| 🚨 | 连续失败达到 `warn_streak` 天数（默认 3，可配置） |
+| 🚫 | 已禁用（`disabled: true`），跳过检测 |

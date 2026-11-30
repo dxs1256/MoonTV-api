@@ -182,6 +182,50 @@ with mock.patch.dict(os.environ, {"MOONTV_PRUNE_HISTORY": "false"}):
 ok("prune_history 可配置关闭", c_off["prune_history"] is False)
 ok("默认开启 prune_history", common.load_config()["prune_history"] is True)
 
+print("=== 11. add.py 的 disabled / adult 支持 ===")
+e_plain = add.build_entry("源A", "https://a.com/api", "https://a.com")
+ok("普通源不写 disabled/adult 字段",
+   "disabled" not in e_plain and "adult" not in e_plain, str(e_plain))
+ok("普通源保留基础字段",
+   e_plain == {"name": "源A", "api": "https://a.com/api", "detail": "https://a.com"},
+   str(e_plain))
+
+e_dis = add.build_entry("源B", "https://b.com/api", "-", disabled=True)
+ok("disabled=True 写入字段", e_dis.get("disabled") is True, str(e_dis))
+ok("disabled 时不误写 adult", "adult" not in e_dis, str(e_dis))
+
+e_adult = add.build_entry("源C", "https://c.com/api", "-", adult=True)
+ok("adult=True 写入字段", e_adult.get("adult") is True, str(e_adult))
+ok("adult 时不误写 disabled", "disabled" not in e_adult, str(e_adult))
+
+e_both = add.build_entry("源D", "https://d.com/api", "-", disabled=True, adult=True)
+ok("两个字段可同时写入",
+   e_both.get("disabled") is True and e_both.get("adult") is True, str(e_both))
+
+# check.py 能正确读取这两个字段（用工作区内临时目录，避免沙箱外写入被拒）
+_tmpdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "_tmp_test")
+os.makedirs(_tmpdir, exist_ok=True)
+_fake = os.path.join(_tmpdir, "sources.json")
+json.dump({"cache_time": 3600, "api_site": {
+    "dis1": {"name": "禁用源", "api": "https://x.com/api", "disabled": True},
+    "norm1": {"name": "正常源", "api": "https://y.com/api"},
+}}, open(_fake, "w", encoding="utf-8"), ensure_ascii=False)
+_orig = check.SOURCES_PATH
+check.SOURCES_PATH = _fake
+try:
+    _loaded = {s["key"]: s for s in check.load_sources()}
+finally:
+    check.SOURCES_PATH = _orig
+    try:
+        os.remove(_fake)
+        os.rmdir(_tmpdir)
+    except OSError:
+        pass
+ok("check.load_sources 读到 disabled=True",
+   _loaded["dis1"]["disabled"] is True, str(_loaded.get("dis1")))
+ok("未标记的源 disabled 为 False",
+   _loaded["norm1"]["disabled"] is False, str(_loaded.get("norm1")))
+
 print()
 print(f"=== 结果: PASS {PASS} / FAIL {FAIL} ===")
 sys.exit(1 if FAIL else 0)
