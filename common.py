@@ -27,6 +27,7 @@ DEFAULTS = {
     "min_items": 0,        # 0 = 不启用"返回条数"门槛
     "max_latency_ms": 0,   # 0 = 不启用"响应延迟"门槛
     "require_search_pass": False,
+    "prune_history": True,  # 是否清理历史中已从 sources.json 删除的源
 }
 
 # 环境变量覆盖映射（优先级高于 config.json）
@@ -42,9 +43,10 @@ ENV_MAP = {
     "min_items": "MOONTV_MIN_ITEMS",
     "max_latency_ms": "MOONTV_MAX_LATENCY_MS",
     "require_search_pass": "MOONTV_REQUIRE_SEARCH_PASS",
+    "prune_history": "MOONTV_PRUNE_HISTORY",
 }
 
-BOOL_KEYS = {"require_search_pass"}
+BOOL_KEYS = {"require_search_pass", "prune_history"}
 INT_KEYS = {
     "timeout_ms", "concurrent_limit", "max_retry", "retry_delay_ms",
     "max_days", "warn_streak", "global_timeout_s", "min_items", "max_latency_ms",
@@ -140,3 +142,42 @@ def extract_history(text):
         return data if isinstance(data, list) else None
     except ValueError:
         return None
+
+
+def prune_orphan_history(history, alive_keys, alive_apis):
+    """清理历史中已从 sources.json 删除的源记录。
+
+    alive_keys / alive_apis 是当前存活源的 key 与规范化后的 api 集合。
+    一条历史记录只要 key 命中或 api 命中其一就保留（兼容旧数据只有 api 的情况）。
+
+    安全阀：alive_keys 与 alive_apis 同时为空时直接原样返回，避免配置读空
+    导致历史被整体清光。
+
+    返回 (清理后的 history, 删除条数)。
+    纯函数，不修改入参。
+    """
+    if not alive_keys and not alive_apis:
+        return history, 0
+
+    removed = 0
+    cleaned = []
+    for day in history:
+        if not isinstance(day, dict):
+            cleaned.append(day)
+            continue
+        rows = day.get("results", [])
+        kept = []
+        for row in rows:
+            if not isinstance(row, dict):
+                kept.append(row)
+                continue
+            key = row.get("key")
+            api = normalize_api(row.get("api"))
+            if (key and key in alive_keys) or (api and api in alive_apis):
+                kept.append(row)
+            else:
+                removed += 1
+        new_day = dict(day)
+        new_day["results"] = kept
+        cleaned.append(new_day)
+    return cleaned, removed

@@ -26,6 +26,7 @@ from datetime import datetime, timezone, timedelta
 
 from common import BASE_DIR, CONFIG_PATH, HISTORY_START, HISTORY_END
 from common import load_config, normalize_api, build_url, extract_history
+from common import prune_orphan_history
 
 SOURCES_PATH = os.path.join(BASE_DIR, "sources.json")
 REPORT_PATH = os.path.join(BASE_DIR, "report.md")
@@ -331,6 +332,14 @@ def main():
     history.append(today_record)
     if len(history) > MAX_DAYS:
         history = history[-MAX_DAYS:]
+
+    # 清理已从 sources.json 删除的源的孤儿历史记录（在统计之前，避免污染趋势）
+    if CFG["prune_history"]:
+        alive_keys = {s["key"] for s in sources}
+        alive_apis = {normalize_api(s["api"]) for s in sources if s["api"]}
+        history, pruned = prune_orphan_history(history, alive_keys, alive_apis)
+        if pruned:
+            print(f"🧹 已清理 {pruned} 条孤儿历史记录（源已从 sources.json 删除）")
 
     stats = compute_stats(sources, history, today_results)
 

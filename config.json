@@ -9,5 +9,6 @@
   "global_timeout_s": 300,
   "min_items": 0,
   "max_latency_ms": 0,
-  "require_search_pass": false
+  "require_search_pass": false,
+  "prune_history": true
 }

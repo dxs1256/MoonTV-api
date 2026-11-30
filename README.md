@@ -95,6 +95,17 @@ python dedupe.py --apply   # 去重并写回
 
 重复判定规则：`api` 去掉首尾空白和末尾斜杠后完全相同即视为重复，每组只保留第一个出现的源。`check.py` 运行时也会提示是否存在重复，但不会自动修改。
 
+## 历史清理
+
+从 `sources.json` 删除源之后，`report.md` 的历史 JSON 里仍会残留该源的旧记录。`check.py` 每次运行会自动清理这些孤儿记录：
+
+- 判定：历史记录中的 `key` 或 `api` 都不在当前 `sources.json` 中即为孤儿
+- 兼容：旧数据若只有 `api` 没有 `key`，按 `api` 匹配（尾斜杠归一）仍可保留
+- **安全阀**：当前存活源集合为空时（例如 `sources.json` 被误清空）直接跳过清理，绝不把历史删光
+- 清理发生在统计之前，不影响成功率与趋势计算
+
+关闭方式：`config.json` 设 `"prune_history": false`，或环境变量 `MOONTV_PRUNE_HISTORY=false`。
+
 ## 本地用法
 
 ```bash
@@ -132,7 +143,8 @@ python dedupe.py --apply
   "global_timeout_s": 300,
   "min_items": 0,
   "max_latency_ms": 0,
-  "require_search_pass": false
+  "require_search_pass": false,
+  "prune_history": true
 }
 ```
 
@@ -145,6 +157,7 @@ python dedupe.py --apply
 | `min_items` | 返回条数下限（0=不启用），返回过少的源判为不健康 |
 | `max_latency_ms` | 响应延迟上限（0=不启用），过慢的源判为不健康 |
 | `require_search_pass` | 健康订阅是否要求搜索也命中 |
+| `prune_history` | 是否自动清理历史中已删除源的孤儿记录（默认 `true`） |
 
 环境变量示例：`MOONTV_TIMEOUT_MS=5000 MOONTV_REQUIRE_SEARCH_PASS=true python check.py`。
 

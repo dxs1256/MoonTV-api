@@ -139,6 +139,49 @@ with mock.patch.object(generate, "REQUIRE_SEARCH_PASS", True):
     ok("is_healthy 接受全部通过", generate.is_healthy({"success": True, "searchStatus": "✅"}) is True)
 ok("is_healthy 拒绝失败源", generate.is_healthy({"success": False}) is False)
 
+print("=== 10. 历史清理机制 ===")
+hist_sample = [
+    {"date": "2026-11-01", "results": [
+        {"key": "a", "api": "https://a.com/api", "success": True},
+        {"key": "dead", "api": "https://dead.com/api", "success": False},
+    ]},
+    {"date": "2026-11-02", "results": [
+        {"key": "a", "api": "https://a.com/api", "success": True},
+        {"key": "dead", "api": "https://dead.com/api", "success": False},
+        {"api": "https://legacy.com/api", "success": True},
+    ]},
+]
+cleaned, removed = common.prune_orphan_history(
+    hist_sample, {"a"},
+    {common.normalize_api("https://a.com/api"),
+     common.normalize_api("https://legacy.com/api")})
+ok("清理掉已删除源的记录", removed == 2, f"removed={removed}")
+ok("存活源记录保留", len(cleaned[0]["results"]) == 1 and cleaned[0]["results"][0]["key"] == "a")
+ok("按 api 命中也保留（旧数据无 key）",
+   len(cleaned[1]["results"]) == 2, str(cleaned[1]["results"]))
+ok("无 key 的记录靠 api 存活",
+   any(r.get("api") == "https://legacy.com/api" for r in cleaned[1]["results"]))
+ok("原 history 未被修改（纯函数）",
+   len(hist_sample[0]["results"]) == 2)
+ok("date 等字段保留", cleaned[0]["date"] == "2026-11-01")
+ok("历史天数不变", len(cleaned) == len(hist_sample))
+
+# 安全阀：源表为空时绝不清理
+safe_hist, safe_removed = common.prune_orphan_history(hist_sample, set(), set())
+ok("安全阀：空源表不清理", safe_removed == 0, f"removed={safe_removed}")
+ok("安全阀：历史完整保留", safe_hist == hist_sample)
+
+# 尾斜杠归一后仍能匹配
+clean2, rem2 = common.prune_orphan_history(
+    [{"date": "d", "results": [{"key": "a", "api": "https://a.com/api/"}]}],
+    {"a"}, {common.normalize_api("https://a.com/api")})
+ok("尾斜杠归一后不算孤儿", rem2 == 0)
+
+with mock.patch.dict(os.environ, {"MOONTV_PRUNE_HISTORY": "false"}):
+    c_off = common.load_config()
+ok("prune_history 可配置关闭", c_off["prune_history"] is False)
+ok("默认开启 prune_history", common.load_config()["prune_history"] is True)
+
 print()
 print(f"=== 结果: PASS {PASS} / FAIL {FAIL} ===")
 sys.exit(1 if FAIL else 0)
