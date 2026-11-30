@@ -1,63 +1,147 @@
-r‰íz{HÈKİ\Ü‹Øš[‹Ù[ˆ]ÛŒÂˆÈJ‹HÛÙ[™Îˆ]‹NJ‹Bˆˆˆ¹k¢yaj9g,9d$HÛİ\˜Ù\ËšœÛÛˆ9­îùb¨9¥¬9®¤;ï#:!ê¹bª9¨(zj£9¨/9o#ùnm¹å'ù¢$9e+ù. Ù^xà ‚‚¹å*9¬åN‚ˆÈ9.©9.¤¹ª(yo#ûï"9£ª:#d;ï#9£"y£ä9é.¹hjùa¦{ï"Bˆ]ÛˆYœB‚ˆÈ9doy.é:(c9ª(yo#Âˆ]ÛˆYœHK[˜[YH¹®¤9d#yéìˆKX\HšÎ‹ËÙ^[\K˜ÛÛKØ\KœÜ›İšYKİ›ÙˆKY]Z[šÎ‹ËÙ^[\K˜ÛÛH‚‚ˆÈ\H9mì¹kf9g*9¥í¹o.¹b-¹­îùb¨ˆ]ÛˆYœHK[˜[YH¹®¤9d#yéìˆKX\H‹‹‹ˆˆKY›Ü˜ÙB‚º+í9¦#‚ˆH:!ê¹bª9¨(zj£˜[YHÈ\HÈ]Z[9¨/9o#ÂˆH\H:aãyi#y¥íºnæ:+©9¢ä¹îç{ï#:`oùacyo%yaizaãyi#y®¤ˆH:!ê¹bª9¨.y£k¹êæyà®ygçùd#yå'ù¢$9e+ù. Ù^{ï#9¥è:g 9¢bùa¦BˆH9a¦yfç¹¥í¹/çy£ yfî¹k¦¹ï*z/æûï#9.#y/&¹è-9gcÈ”ÓÓˆ9îäù§¡ˆH›Ü›X[^™WØ\H9îçù. 9å,HÛÛ[[Ûˆ9ª(ygeù£ä9/¦ûï#:`oùacy.#ˆY\KœH:`.ú/¤y¯ ¹éîÂˆˆˆ‚š[\Ü\™Ü\œÙBš[\ÜœÛÛ‚š[\ÜÜÂš[\Ü™Bš[\ÜŞ\Âš[\Ü\›X‹œ\œÙB‚™œ›ÛHÛÛ[[Ûˆ[\ÜTÑWÑT‹›Ü›X[^™WØ\B‚”ÓÕTÑT×ÔUHÜË™[š\›Û‹™Ù]
-”ÓÕTÑT×ÔUŠHÜˆÜËœ]š›Ú[ŠTÑWÑT‹œÛİ\˜Ù\ËšœÛÛˆŠB”ÒUT×ÒÑVHH˜\WÜÚ]H‚‚‚™Yˆ\×Úİ\›
-\›
-N‚ˆN‚ˆ\œÙYH\›X‹œ\œÙK\›\œÙJ\›
-Bˆ™]\›ˆ\œÙYœØÚ[YH[ˆ
-š‹šÈŠH[™›ÛÛ
-\œÙY›™]ØÊBˆ^Ù\˜[YQ\œ›Ü‚ˆ™]\›ˆ˜[ÙB‚‚™YˆXZÙWÚÙ^J\K]Z[^\İ[™ÊN‚ˆˆˆ¹¨.y£kˆ]Z[9¢%ˆ\H9æ¡9gçùd#yå'ù¢$9e+ù. Ù^xà ˆˆˆ‚ˆ˜\ÙHHˆ‚ˆ›Üˆ\›[ˆ
-]Z[\JN‚ˆYˆ\›[™\×Úİ\›
-\›
-N‚ˆÜİH\›X‹œ\œÙK\›\œÙJ\›
-K›™]ØËœÜ]
-ŠVËLWBˆÜİHÜİœÜ]
-ˆŠVÌBˆ˜\ÙHH™KœİXŠˆ–×˜K^ŒNWH‹ˆ‹Üİ›İÙ\Š
-JBˆYˆ˜\ÙN‚ˆœ™XZÂˆYˆ›İ˜\ÙN‚ˆ˜\ÙHHœÛİ\˜ÙH‚ˆÙ^HH˜\ÙBˆˆH‚ˆÚ[HÙ^H[ˆ^\İ[™Î‚ˆÙ^HHˆØ˜\Ù_^ÛŸH‚ˆˆ
-ÏHBˆ™]\›ˆÙ^B‚‚™Yˆ›Û\
-X™[™\]Z\™YUYKY˜][S›Û™JN‚ˆÚ[HYN‚ˆİY™š^HˆˆŞÙY˜][WHˆYˆY˜][[ÙHˆ‚ˆN‚ˆ˜[YHH[œ]
-ˆÛX™[^ÜİY™š^NˆŠKœİš\
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""å®‰å…¨åœ°å‘ sources.json æ·»åŠ æ–°æºï¼Œè‡ªåŠ¨æ ¡éªŒæ ¼å¼å¹¶ç”Ÿæˆå”¯ä¸€ keyã€‚
 
-Bˆ^Ù\SÑ‘\œ›Ü‚ˆš[
-—º/¤ùaiyîäù§gûï#9¤ãy/g9mì¹cå¹­¢ŠBˆŞ\Ë™^]
-JBˆYˆ›İ˜[YH[™Y˜][\È›İ›Û™N‚ˆ˜[YHHY˜][ˆYˆ˜[YHÜˆ›İ™\]Z\™Y‚ˆ™]\›ˆ˜[YBˆš[
-ˆ:+éykeù«­y.#z ïy..¹ên»ï#:+íúaãy¥¬:/¤ùaiHŠB‚‚™YˆÛÛXİÚ[\˜Xİ]™J\WÜÚ]JN‚ˆš[
-OOH9­îùb¨9¥¬9®¤;ï"9æí9£©yfçº/i¹/oùå*:næ:+©9`/È:-ìú/áùcëú`"zhn{ï"OOOHŠBˆ˜[YHH›Û\
-º-a9®¤9d#yéìŠBˆÚ[HYN‚ˆ\HH›Û\
-TH9g,9g`;ï"Úûï"HŠBˆYˆ\×Úİ\›
-\JN‚ˆœ™XZÂˆš[
-ˆ9oázhnù¦+ùd"9¬åyæ¡ÚÈ9g,9g`;ï#:+íúaãy¥¬:/¤ùaiHŠBˆ]Z[H›Û\
-¹êæyà®y..úhm{ï"9cëú`"{ï#9fçº/iº-ìú/áûï"H‹™\]Z\™YQ˜[ÙJB‚ˆ›Ü›HH›Ü›X[^™WØ\J\JBˆ›ÜˆÙ^KÜ˜È[ˆ\WÜÚ]Kš][\Ê
-N‚ˆYˆ›Ü›X[^™WØ\JÜ˜Ë™Ù]
-˜\HŠJHOH›Ü›N‚ˆš[
-ˆ¸¦¨;î#È:+éH\H9mì¹kf9g*;ï"Ù^NˆÚÙ^_K9d#yéìˆÜÜ˜Ë™Ù]
-	Û˜[YIÊ_{ï"{ï#9§*ºaãyi#y­îùb¨ŠBˆ™]\›ˆ›Û™Bˆ™]\›ˆ˜[YK\K]Z[Üˆ‹H‚‚‚™YˆXZ[Š
-N‚ˆ\œÙ\ˆH\™Ü\œÙK\™İ[Y[\œÙ\Š\ØÜš\[ÛH¹d$HÛİ\˜Ù\ËšœÛÛˆ9­îùb¨9¥¬9®¤ŠBˆ\œÙ\‹˜YØ\™İ[Y[
-‹K[˜[YH‹[Hº-a9®¤9d#yéìŠBˆ\œÙ\‹˜YØ\™İ[Y[
-‹KX\H‹[HTH9g,9g`;ï"›İšYKİ›Ù9£©ycèûï"HŠBˆ\œÙ\‹˜YØ\™İ[Y[
-‹KY]Z[‹[H¹êæyà®y..úhm{ï#9cëú`"HŠBˆ\œÙ\‹˜YØ\™İ[Y[
-‹KY›Ü˜ÙH‹Xİ[ÛHœİÜ™WİYH‹[H˜\H9mì¹kf9g*9¥í¹.ãyo.¹b-¹­îùb¨ŠBˆ\™ÜÈH\œÙ\‹œ\œÙWØ\™ÜÊ
-B‚ˆÚ]Ü[ŠÓÕTÑT×ÔUœˆ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆÙ™ÈHœÛÛ‹›ØY
-ŠBˆ\WÜÚ]HHÙ™Ë™Ù]
-ÒUT×ÒÑVKßJB‚ˆYˆ\™ÜË›˜[YHÜˆ\™ÜË˜\N‚ˆYˆ›İ\™ÜË›˜[YHÜˆ›İ\™ÜË˜\N‚ˆ\œÙ\‹™\œ›ÜŠ¹doy.é:(c9ª(yo#ùoázhnùd#9¥í¹£ä9/¦ÈK[˜[YH9d£KX\HŠBˆ˜[YK\K]Z[H\™ÜË›˜[YKœİš\
+ç”¨æ³•:
+    # äº¤äº’æ¨¡å¼ï¼ˆæ¨èï¼ŒæŒ‰æç¤ºå¡«å†™ï¼‰
+    python add.py
 
-K\™ÜË˜\Kœİš\
+    # å‘½ä»¤è¡Œæ¨¡å¼
+    python add.py --name "æºåç§°" --api "https://example.com/api.php/provide/vod" --detail "https://example.com"
 
-K
-\™ÜË™]Z[Üˆ‹HŠKœİš\
+    # api å·²å­˜åœ¨æ—¶å¼ºåˆ¶æ·»åŠ 
+    python add.py --name "æºåç§°" --api "..." --force
 
-BˆYˆ›İ˜[YN‚ˆ\œÙ\‹™\œ›ÜŠ‹K[˜[YH9.#z ïy..¹ênˆŠBˆYˆ›İ\×Úİ\›
-\JN‚ˆ\œÙ\‹™\œ›ÜŠ‹KX\H9oázhnù¦+ùd"9¬åyæ¡ÚÈ9g,9g`ŠBˆYˆ]Z[OH‹Hˆ[™›İ\×Úİ\›
-]Z[
-N‚ˆ\œÙ\‹™\œ›ÜŠ‹KY]Z[9oázhnù¦+ùd"9¬åyæ¡ÚÈ9g,9g`ŠBˆ›Ü›HH›Ü›X[^™WØ\J\JBˆ›ÜˆÙ^KÜ˜È[ˆ\WÜÚ]Kš][\Ê
-N‚ˆYˆ›Ü›X[^™WØ\JÜ˜Ë™Ù]
-˜\HŠJHOH›Ü›N‚ˆYˆ›İ\™ÜË™›Ü˜ÙN‚ˆš[
-ˆ¸§c\H9mì¹kf9g*;ï"Ù^NˆÚÙ^_K9d#yéìˆÜÜ˜Ë™Ù]
-	Û˜[YIÊ_{ï"{ï#9§*¹­îùb¨ŠBˆš[
-ˆ9i ¹èkº+©:) zaãyi#y­îùb¨;ï#:+íùb¨KY›Ü˜ÙHŠBˆ™]\›‚ˆ[HH
-˜[YK\K]Z[
-Bˆ[ÙN‚ˆ[HHÛÛXİÚ[\˜Xİ]™J\WÜÚ]JBˆYˆ[H\È›Û™N‚ˆ™]\›‚‚ˆ˜[YK\K]Z[H[BˆÙ^HHXZÙWÚÙ^J\K]Z[\WÜÚ]JBˆ\WÜÚ]VÚÙ^WHHÈ›˜[YHˆ˜[YK˜\Hˆ\K™]Z[ˆ]Z[BˆÙ™ÖÔÒUT×ÒÑVWHH\WÜÚ]B‚ˆÚ]Ü[ŠÓÕTÑT×ÔUÈ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆœÛÛ‹™[\
-Ù™Ë‹[œİ\™WØ\ØÚZOQ˜[ÙK[™[LŠBˆ‹Üš]J—ˆŠB‚ˆš[
-ˆ—¸§!H9mì¹­îùb¨ŞÚÙ^_WHÛ˜[Y_HŠBˆš[
-ˆˆ\NˆØ\_HŠBˆš[
-ˆˆ9odùbcyalHÛ[Š\WÜÚ]J_H9.*¹®¤ŠBˆš[
-—¹."ù. 9«i{ï&œ]ÛˆÚXÚËœH9¨à9­bûï#9¢%¹£ä9.©9d#¹ëbyo¡HXİ[ÛœÈ9k¦¹¥íº/ä:(cŠB‚‚šYˆ×Û˜[YW×ÈOH—×ÛXZ[—×È‚ˆXZ[Š
-B
+è¯´æ˜:
+    - è‡ªåŠ¨æ ¡éªŒ name / api / detail æ ¼å¼
+    - api é‡å¤æ—¶é»˜è®¤æ‹’ç»ï¼Œé¿å…å¼•å…¥é‡å¤æº
+    - è‡ªåŠ¨æ ¹æ®ç«™ç‚¹åŸŸåç”Ÿæˆå”¯ä¸€ keyï¼Œæ— éœ€æ‰‹å†™
+    - å†™å›æ—¶ä¿æŒå›ºå®šç¼©è¿›ï¼Œä¸ä¼šç ´å JSON ç»“æ„
+    - normalize_api ç»Ÿä¸€ç”± common æ¨¡å—æä¾›ï¼Œé¿å…ä¸ dedupe.py é€»è¾‘æ¼‚ç§»
+"""
+import argparse
+import json
+import os
+import re
+import sys
+import urllib.parse
+
+from common import BASE_DIR, normalize_api
+
+SOURCES_PATH = os.environ.get("SOURCES_PATH") or os.path.join(BASE_DIR, "sources.json")
+SITES_KEY = "api_site"
+
+
+def is_http_url(url):
+    try:
+        parsed = urllib.parse.urlparse(url)
+        return parsed.scheme in ("http", "https") and bool(parsed.netloc)
+    except ValueError:
+        return False
+
+
+def make_key(api, detail, existing):
+    """æ ¹æ® detail æˆ– api çš„åŸŸåç”Ÿæˆå”¯ä¸€ keyã€‚"""
+    base = ""
+    for url in (detail, api):
+        if url and is_http_url(url):
+            host = urllib.parse.urlparse(url).netloc.split("@")[-1]
+            host = host.split(":")[0]
+            base = re.sub(r"[^a-z0-9]", "", host.lower())
+            if base:
+                break
+    if not base:
+        base = "source"
+    key = base
+    n = 2
+    while key in existing:
+        key = f"{base}{n}"
+        n += 1
+    return key
+
+
+def prompt(label, required=True, default=None):
+    while True:
+        suffix = f" [{default}]" if default else ""
+        try:
+            value = input(f"{label}{suffix}: ").strip()
+        except EOFError:
+            print("\nè¾“å…¥ç»“æŸï¼Œæ“ä½œå·²å–æ¶ˆ")
+            sys.exit(1)
+        if not value and default is not None:
+            value = default
+        if value or not required:
+            return value
+        print("  è¯¥å­—æ®µä¸èƒ½ä¸ºç©ºï¼Œè¯·é‡æ–°è¾“å…¥")
+
+
+def collect_interactive(api_site):
+    print("=== æ·»åŠ æ–°æºï¼ˆç›´æ¥å›è½¦ä½¿ç”¨é»˜è®¤å€¼ / è·³è¿‡å¯é€‰é¡¹ï¼‰===")
+    name = prompt("èµ„æºåç§°")
+    while True:
+        api = prompt("API åœ°å€ï¼ˆhttp/httpsï¼‰")
+        if is_http_url(api):
+            break
+        print("  å¿…é¡»æ˜¯åˆæ³•çš„ http/https åœ°å€ï¼Œè¯·é‡æ–°è¾“å…¥")
+    detail = prompt("ç«™ç‚¹ä¸»é¡µï¼ˆå¯é€‰ï¼Œå›è½¦è·³è¿‡ï¼‰", required=False)
+
+    norm = normalize_api(api)
+    for key, src in api_site.items():
+        if normalize_api(src.get("api")) == norm:
+            print(f"âš ï¸ è¯¥ api å·²å­˜åœ¨ï¼ˆkey: {key}, åç§°: {src.get('name')}ï¼‰ï¼Œæœªé‡å¤æ·»åŠ ")
+            return None
+    return name, api, detail or "-"
+
+
+def main():
+    parser = argparse.ArgumentParser(description="å‘ sources.json æ·»åŠ æ–°æº")
+    parser.add_argument("--name", help="èµ„æºåç§°")
+    parser.add_argument("--api", help="API åœ°å€ï¼ˆprovide/vod æ¥å£ï¼‰")
+    parser.add_argument("--detail", help="ç«™ç‚¹ä¸»é¡µï¼Œå¯é€‰")
+    parser.add_argument("--force", action="store_true", help="api å·²å­˜åœ¨æ—¶ä»å¼ºåˆ¶æ·»åŠ ")
+    args = parser.parse_args()
+
+    with open(SOURCES_PATH, "r", encoding="utf-8") as f:
+        cfg = json.load(f)
+    api_site = cfg.get(SITES_KEY, {})
+
+    if args.name or args.api:
+        if not args.name or not args.api:
+            parser.error("å‘½ä»¤è¡Œæ¨¡å¼å¿…é¡»åŒæ—¶æä¾› --name å’Œ --api")
+        name, api, detail = args.name.strip(), args.api.strip(), (args.detail or "-").strip()
+        if not name:
+            parser.error("--name ä¸èƒ½ä¸ºç©º")
+        if not is_http_url(api):
+            parser.error("--api å¿…é¡»æ˜¯åˆæ³•çš„ http/https åœ°å€")
+        if detail != "-" and not is_http_url(detail):
+            parser.error("--detail å¿…é¡»æ˜¯åˆæ³•çš„ http/https åœ°å€")
+        norm = normalize_api(api)
+        for key, src in api_site.items():
+            if normalize_api(src.get("api")) == norm:
+                if not args.force:
+                    print(f"âŒ api å·²å­˜åœ¨ï¼ˆkey: {key}, åç§°: {src.get('name')}ï¼‰ï¼Œæœªæ·»åŠ ")
+                    print("   å¦‚ç¡®è®¤è¦é‡å¤æ·»åŠ ï¼Œè¯·åŠ  --force")
+                    return
+        entry = (name, api, detail)
+    else:
+        entry = collect_interactive(api_site)
+        if entry is None:
+            return
+
+    name, api, detail = entry
+    key = make_key(api, detail, api_site)
+    api_site[key] = {"name": name, "api": api, "detail": detail}
+    cfg[SITES_KEY] = api_site
+
+    with open(SOURCES_PATH, "w", encoding="utf-8") as f:
+        json.dump(cfg, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+    print(f"\nâœ… å·²æ·»åŠ  [{key}] {name}")
+    print(f"   api: {api}")
+    print(f"   å½“å‰å…± {len(api_site)} ä¸ªæº")
+    print("\nä¸‹ä¸€æ­¥ï¼špython check.py æ£€æµ‹ï¼Œæˆ–æäº¤åç­‰å¾… Actions å®šæ—¶è¿è¡Œ")
+
+
+if __name__ == "__main__":
+    main()

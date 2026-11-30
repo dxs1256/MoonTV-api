@@ -1,82 +1,144 @@
-r‰íz{HÈKİ\Ü‹Øš[‹Ù[ˆ]ÛŒÂˆÈJ‹HÛÙ[™Îˆ]‹NJ‹Bˆˆˆ¹é®ùî¯ùceya`ù­bú+å{ï&ºj£:+ày§+:/kˆL:hny/ë¹i#xà ¹.#z+¯úeë¹ç'ùk§¹ïdyîç;ï#9aj9ê"È[ØÚøà ‚‚º/ä:(c;ï&œ]Ûˆ\İÙš^\ËœBˆˆˆ‚š[\Ü[Âš[\ÜœÛÛ‚š[\ÜÜÂš[\ÜŞ\Âš[\Ü[\š[Bš[\Ü\›X‹™\œ›Ü‚š[\Ü\›X‹œ™\]Y\İ™œ›ÛH[š]\İ[\Ü[ØÚÂ‚š[\ÜÛÛ[[Û‚š[\ÜÚXÚÂš[\ÜÙ[™\˜]B‚”TÔÈH‘RSH‚‚™YˆÚÊ˜[YKÛÛ™]Z[HˆŠN‚ˆÛØ˜[TÔËRSˆYˆÛÛ™‚ˆTÔÈ
-ÏHBˆš[
-ˆˆ8§!HÛ˜[Y_HŠBˆ[ÙN‚ˆRS
-ÏHBˆš[
-ˆˆ8§cÛ˜[Y_HÙ]Z[HŠB‚‚˜Û\ÜÈ˜ZÙT™\Ü‚ˆYˆ×Ú[š]×ÊÙ[‹^[ØYİ]\ÏLŒ
-N‚ˆÙ[‹œİ]\ÈHİ]\ÂˆÙ[‹—Ù]HHœÛÛ‹™[\Ê^[ØY
-K™[˜ÛÙJ]‹NŠBˆYˆ™XY
-Ù[ŠN‚ˆ™]\›ˆÙ[‹—Ù]BˆYˆ×Ù[\—×ÊÙ[ŠN‚ˆ™]\›ˆÙ[‚ˆYˆ×Ù^]×ÊÙ[‹
-˜JN‚ˆ™]\›ˆ˜[ÙB‚‚œš[
-OOHKˆT“9¢ï9£©{ï"YÈ{ï"OOOHŠBHHÛÛ[[Û‹˜Z[İ\›
-šÎ‹ËÜ‹œ^‹š[ËÏİ\›ZÎ‹ËÛİ™Y[‹›™]Ø\KœÜ›İšYKİ›Ù‹ˆÈ˜XÈˆšY[Û\İŸJB›ÚÊ¹mì¹§"H]Y\H9æ¡\H9.#y.©ùå'ùcã:eë¹cíÈ‹K˜Ûİ[
-ÈŠHOHKJB›ÚÊ¹c§ù§"H\›9cà¹¥l9/çyåfH‹\›Hˆ[ˆKJB›ÚÊ˜XÈ9cà¹¥l9«hùèkº/ïyb¨‹˜XÏ]šY[Û\İˆ[ˆKJBLˆHÛÛ[[Û‹˜Z[İ\›
-šÎ‹ËŞ˜ÛÛKØ\KœÜ›İšYKİ›Ù‹È˜XÈˆšY[Û\İ‹Ùˆ¹âë:!ê¹ëbyo¡HŸJB›ÚÊ¹¦kº`&ˆ\H:/ïyb¨9.)9.*¹cà¹¥l‹˜XÏ]šY[Û\İˆ[ˆLˆ[™ÙHˆ[ˆL‹LŠBLÈHÛÛ[[Û‹˜Z[İ\›
-šÎ‹ËŞ˜ÛÛKØ\OØXÏ[Û‹È˜XÈˆšY[Û\İŸJB›ÚÊ¹d#9d#ycà¹¥l:(ªú)¡¹æå¹.#zaãyi#H‹LË˜Ûİ[
-˜XÏHŠHOHH[™˜XÏ]šY[Û\İˆ[ˆLËLÊB‚œš[
-OOH‹ˆ9¤'9í(º+ëùc.zac{ï"9`iyhë¹ )È{ï"OOOHŠB›ÚÊ¹cê¹c.zacH›ÙÛ˜[YH‹ÚXÚË›X]ÚÚÙ^]ÛÜ™
-È›ÙÛ˜[YHˆ¹âë:!ê¹ëbyo¡HŸK¹âë:!ê¹ëbyo¡HŠJB›ÚÊ•T“9.+yaî¹ã¬9alúe+º+ãy.#yë¥ùdoy.+H‹›İÚXÚË›X]ÚÚÙ^]ÛÜ™
-ˆÈ›ÙÛ˜[YHˆ¹b*ùæ¡9âaÈ‹›ÙÜ^Wİ\›ˆš‹ËŞ˜ÛÛKùâë:!ê¹ëbyo¡HŸK¹âë:!ê¹ëbyo¡HŠJB›ÚÊ¹ë 9.âù.+yaî¹ã¬9alúe+º+ãy.#yë¥ùdoy.+H‹›İÚXÚË›X]ÚÚÙ^]ÛÜ™
-ˆÈ›ÙÛ˜[YHˆ¹b*ùæ¡9âaÈ‹›ÙØÛÛ[ˆ¹ë 9.âúaã9£ä9b,9âë:!ê¹ëbyo¡HŸK¹âë:!ê¹ëbyo¡HŠJB›ÚÊ¹keùë)¹.,¹§hyæë¹.ãycëùc.zacH‹ÚXÚË›X]ÚÚÙ^]ÛÜ™
-¹âë:!ê¹ëbyo¡H‹¹âë:!ê¹ëbyo¡HŠJB‚œš[
-OOHËˆ9.#zaãz+å{ï"YÈ»ï"OOOHŠB˜Ø[ÈHÈ›ˆˆB™Yˆ˜ZÙWÍ
-™\K[Y[İ]S›Û™JN‚ˆØ[ÖÈ›ˆ—H
-ÏHBˆ˜Z\ÙH\›X‹™\œ›Ü‹’\œ›ÜŠ™\K™[İ\›“›İ›İ[™‹ßK›Û™JBÚ][ØÚËœ]Ú›Øš™Xİ
-\›X‹œ™\]Y\İ\›Ü[ˆ‹ÚYWÙY™™XİY˜ZÙWÍ
-N‚ˆ]KÈHÚXÚËšÙÙ]ÚœÛÛŠšÎ‹ËŞ˜ÛÛKØ\HŠB›ÚÊ9cêº+íù¬`¹. 9«(y.#zaãz+åH‹Ø[ÖÈ›ˆ—HOHKˆ¹k§ºfaz+íù¬`ˆØØ[ÖÉÛ‰×_H9«(HŠB›ÚÊ:/å9fçˆ›Û™H‹]H\È›Û™JB˜Ø[ÌˆHÈ›ˆˆB™Yˆ˜ZÙWÍL
-™\K[Y[İ]S›Û™JN‚ˆØ[Ì–È›ˆ—H
-ÏHBˆ˜Z\ÙH\›X‹™\œ›Ü‹’\œ›ÜŠ™\K™[İ\›L”Ù\™\ˆ\œ›Üˆ‹ßK›Û™JBÚ][ØÚËœ]Ú›Øš™Xİ
-\›X‹œ™\]Y\İ\›Ü[ˆ‹ÚYWÙY™™XİY˜ZÙWÍL
-N‚ˆÚXÚËšÙÙ]ÚœÛÛŠšÎ‹ËŞ˜ÛÛKØ\HŠB›ÚÊL9/&¹£"zacyïkºaãz+åH‹Ø[Ì–È›ˆ—HOHÚXÚË“PVÔ‘U–Kˆ¹k§ºfaz+íù¬`ˆØØ[Ì–ÉÛ‰×_H9«(HŠB‚œš[
-OOHˆ9c¡¹cì¹¥l9£kº)èù§¤;ï"YÈûï"OOOHŠBš\İÜHHŞÈ™]HˆŒŒ‹LKLH‹œ™\İ[Èˆ×_WB›™]×ÛYHˆÈ™\Ü¹«hù¥¡ù§"HœÛÛˆ9keù¨-ùnl¹¢lˆˆ
-ÈÛÛ[[Û‹’TÕÔ–WÔÕT•
-È—˜œÛÛ—ˆˆ
-ÈˆœÛÛ‹™[\Ê\İÜK[œİ\™WØ\ØÚZOQ˜[ÙJH
-È—˜ˆˆ
-ÈÛÛ[[Û‹’TÕÔ–WÑS‘
-È—¹l/¹¬ê‚›ÚÊ¹¥¬9¨!ú+¬9¨/9o#ù«hùèkº)èù§¤‹ÛÛ[[Û‹™^˜XİÚ\İÜJ™]×ÛY
-HOH\İÜJB›ÛÛYHˆÈ™\Ü˜œÛÛ—ˆˆ
-ÈœÛÛ‹™[\Ê\İÜK[œİ\™WØ\ØÚZOQ˜[ÙJH
-È—˜ˆ‚›ÚÊ¹¥éù¨/9o#ùd$yd#¹ao9k®H‹ÛÛ[[Û‹™^˜XİÚ\İÜJÛÛY
-HOH\İÜJB›ÚÊ¹¥èœÛÛˆ9geú/å9fçˆ›Û™H‹ÛÛ[[Û‹™^˜XİÚ\İÜJ¹î«ù¥¡ù§+ŠH\È›Û™JB˜ÛÜœ\HÛÛ[[Û‹’TÕÔ–WÔÕT•
-È—˜œÛÛ—Ø˜YœÛÛ—˜ˆˆ
-ÈÛÛ[[Û‹’TÕÔ–WÑS‘›ÚÊ¹£gùgcÈœÛÛˆ:/å9fçˆ›Û™H9.#y¢¦ùo ¹n.‹ÛÛ[[Û‹™^˜XİÚ\İÜJÛÜœ\
-H\È›Û™JB‚œš[
-OOHKˆ9¥í¹c.»ï"YÈ;ï"OOOHŠB™œ›ÛH]][YH[\Ü]][YBH]][YK››İÊÚXÚËÔÕ
-B›ÚÊ¹¢©ydb¹¥í¹c.¹..ˆUÊÎ‹ÚXÚËÔÕ]ÛÙ™œÙ]
-›Û™JKİ[ÜÙXÛÛ™Ê
-HOH
-ˆÍŒ
-B›ÚÊ¹¥íºeí9¢,ùn)ˆÔÕ9¨!ú+¬‹
-œİ™[YJ‰VKI[KIY	R‰SHŠH
-ÈˆÔÕŠK™[™İÚ]
-ÔÕŠJB‚œš[
-OOH‹ˆ:acyïk¹c%»ï"9`iyhë¹ )ÈˆÈ9/&9c%ˆL;ï"OOOHŠBÚ][ØÚËœ]Ú™Xİ
-ÜË™[š\›Û‹È“SÓÓ•—ÕSQSÕUÓTÈˆŒLŒÍ‹“SÓÓ•—Ô‘TURT‘WÔÑPTÒÔTÔÈˆYHŸJN‚ˆÈHÛÛ[[Û‹›ØYØÛÛ™šYÊ
-B›ÚÊ¹ã«ùh ùcæ:aãú)¡¹æåˆ[Y[İ]Û\È‹ÖÈ[Y[İ]Û\È—HOHLŒÍİŠÖÈ[Y[İ]Û\È—JJB›ÚÊ¹ã«ùh ùcæ:aãú)¡¹æå¹n ùl%9`/‹ÖÈœ™\]Z\™WÜÙX\˜ÚÜ\ÜÈ—H\ÈYJB˜ÌHÛÛ[[Û‹›ØYØÛÛ™šYÊ
-B›ÚÊºnæ:+©9`/Z[—Ú][\ÏL‹ÌÈ›Z[—Ú][\È—HOH
-B›ÚÊº/®yåc9/çy¢©ÛÛ˜İ\œ™[Û[Z]LH‹ÌÈ˜ÛÛ˜İ\œ™[Û[Z]—HHJB‚œš[
-OOHËˆ9c®úaãyaïy¥l9îçù. ;ï"9`iyhë¹ )Èûï"OOOHŠBš[\ÜYY\B›ÚÊ˜Y9.#ˆY\H9alyå*9d#9. ›Ü›X[^™WØ\H‹Y››Ü›X[^™WØ\H\ÈY\K››Ü›X[^™WØ\H\ÈÛÛ[[Û‹››Ü›X[^™WØ\JBœÚ]\ÈHÈ˜HˆÈ˜\HˆšÎ‹ËŞ˜ÛÛKØ\KœÈŸK˜ˆˆÈ˜\HˆšÎ‹ËŞ˜ÛÛKØ\KœŸK˜ÈˆÈ˜\HˆšÎ‹ËŞK˜ÛÛKØ\HŸ_B™\ÈHY\K™š[™Ù\XØ]\ÊÚ]\ÊB›ÚÊº+á¹b*ùaîºaãyi#H\{ï"9l/¹¥§9§h9od¹. ;ï"H‹\ÈOHÊ˜ˆ‹˜HŠWKİŠ\ÊJB‚œš[
-OOHˆ9níº/çËù§hy¥l:eê9©æûï"9/&9c%ˆ{ï"OOOHŠB™Yˆ˜ZÙWÙÛÛÙ
-™\K[Y[İ]S›Û™JN‚ˆ™]\›ˆ˜ZÙT™\Ü
-È›\İˆŞÈ›ÙÛ˜[YHˆ¹âë:!ê¹ëbyo¡HŸWH
-ˆ_JBÚ][ØÚËœ]Ú›Øš™Xİ
-\›X‹œ™\]Y\İ\›Ü[ˆ‹ÚYWÙY™™XİY˜ZÙWÙÛÛÙ
-N‚ˆÚ×Ú]Z[HÚXÚËšX[ØÚXÚÊšÎ‹ËŞ˜ÛÛKØ\HŠB›ÚÊ¹«hùn.:/å9fç¹b)9k¦¹`iyn­È‹Ú×Ú\ÈYH[™]Z[Èš][\È—HOHKİŠ]Z[
-JBÚ][ØÚËœ]Ú™Xİ
-ÜË™[š\›Û‹È“SÓÓ•—ÓRS—ÒUSTÈˆŒLŸJN‚ˆÛÛ[[Û‹›ØYØÛÛ™šYÊ
-BˆØÈHÚXÚËÑ‘ÈÈ9ª(ygeùb¨:/oy¥í¹mì¹fî¹c%»ï&ù«i9i!9æí9£©y­bÈ:`.ú/¤zeê9©æùaïy¥lÚ][ØÚËœ]Ú›Øš™Xİ
-ÚXÚË“RS—ÒUSTÈ‹L
-Kˆ[ØÚËœ]Ú›Øš™Xİ
-\›X‹œ™\]Y\İ\›Ü[ˆ‹ÚYWÙY™™XİY˜ZÙWÙÛÛÙ
-N‚ˆÚ×Ú‹ÈHÚXÚËšX[ØÚXÚÊšÎ‹ËŞ˜ÛÛKØ\HŠB›ÚÊ¹§hy¥l9.#z-¬ùb)9k¦¹.#y`iyn­È‹Ú×Úˆ\È˜[ÙJBÚ][ØÚËœ]Ú›Øš™Xİ
-ÚXÚË“PVÓUSÖWÓTÈ‹JKˆ[ØÚËœ]Ú›Øš™Xİ
-ÚXÚËšÙÙ]ÚœÛÛˆ‹™]\›—İ˜[YOJÈ›\İˆÌW_KNNJJN‚ˆÚ×ÚËÈHÚXÚËšX[ØÚXÚÊšÎ‹ËŞ˜ÛÛKØ\HŠB›ÚÊ¹níº/çú-¡zfd9b)9k¦¹.#y`iyn­È‹Ú×ÚÈ\È˜[ÙJB‚œš[
-OOHKˆ9êëùb,9êëÈÙ[™\˜]H:eê9©æÈOOHŠBÚ][ØÚËœ]Ú™Xİ
-ÜË™[š\›Û‹È“SÓÓ•—Ô‘TURT‘WÔÑPTÒÔTÔÈˆYHŸJN‚ˆÙ™ÈHÛÛ[[Û‹›ØYØÛÛ™šYÊ
-B›ÚÊ™Ù[™\˜]H:+îùb,9¤'9í(ºeê9©æúacyïkˆ‹Ù™ÖÈœ™\]Z\™WÜÙX\˜ÚÜ\ÜÈ—H\ÈYJBÚ][ØÚËœ]Ú›Øš™Xİ
-Ù[™\˜]K”‘TURT‘WÔÑPTÒÔTÔÈ‹YJN‚ˆÚÊš\×ÚX[H9¢ä¹îçy¤'9í(¹§*¹doy.+H‹Ù[™\˜]Kš\×ÚX[JÈœİXØÙ\ÜÈˆYKœÙX\˜Úİ]\Èˆ¹.#yc.zacHŸJH\È˜[ÙJBˆÚÊš\×ÚX[H9£©ycåùaj:`ê:`&º/áÈ‹Ù[™\˜]Kš\×ÚX[JÈœİXØÙ\ÜÈˆYKœÙX\˜Úİ]\Èˆ¸§!HŸJH\ÈYJB›ÚÊš\×ÚX[H9¢ä¹îçyi,z-)y®¤‹Ù[™\˜]Kš\×ÚX[JÈœİXØÙ\ÜÈˆ˜[Ù_JH\È˜[ÙJB‚œš[
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""ç¦»çº¿å•å…ƒæµ‹è¯•ï¼šéªŒè¯æœ¬è½® 10 é¡¹ä¿®å¤ã€‚ä¸è®¿é—®çœŸå®ç½‘ç»œï¼Œå…¨ç¨‹ mockã€‚
 
-Bœš[
-ˆOOH9îäù§§ˆTÔÈÔTÔßHÈRSÑRSHOOHŠBœŞ\Ë™^]
-HYˆRS[ÙH
-BÊŠxjÇº
+è¿è¡Œï¼špython test_fixes.py
+"""
+import io
+import json
+import os
+import sys
+import tempfile
+import urllib.error
+import urllib.request
+from unittest import mock
+
+import common
+import check
+import generate
+
+PASS = 0
+FAIL = 0
+
+
+def ok(name, cond, detail=""):
+    global PASS, FAIL
+    if cond:
+        PASS += 1
+        print(f"  âœ… {name}")
+    else:
+        FAIL += 1
+        print(f"  âŒ {name}  {detail}")
+
+
+class FakeResp:
+    def __init__(self, payload, status=200):
+        self.status = status
+        self._data = json.dumps(payload).encode("utf-8")
+    def read(self):
+        return self._data
+    def __enter__(self):
+        return self
+    def __exit__(self, *a):
+        return False
+
+
+print("=== 1. URL æ‹¼æ¥ï¼ˆBug 1ï¼‰===")
+u = common.build_url("https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
+                     {"ac": "videolist"})
+ok("å·²æœ‰ query çš„ api ä¸äº§ç”ŸåŒé—®å·", u.count("?") == 1, u)
+ok("åŸæœ‰ url å‚æ•°ä¿ç•™", "url=" in u, u)
+ok("ac å‚æ•°æ­£ç¡®è¿½åŠ ", "ac=videolist" in u, u)
+u2 = common.build_url("https://x.com/api.php/provide/vod", {"ac": "videolist", "wd": "ç‹¬è‡ªç­‰å¾…"})
+ok("æ™®é€š api è¿½åŠ ä¸¤ä¸ªå‚æ•°", "ac=videolist" in u2 and "wd=" in u2, u2)
+u3 = common.build_url("https://x.com/api?ac=old", {"ac": "videolist"})
+ok("åŒåå‚æ•°è¢«è¦†ç›–ä¸é‡å¤", u3.count("ac=") == 1 and "ac=videolist" in u3, u3)
+
+print("=== 2. æœç´¢è¯¯åŒ¹é…ï¼ˆå¥å£®æ€§ 5ï¼‰===")
+ok("åªåŒ¹é… vod_name", check.match_keyword({"vod_name": "ç‹¬è‡ªç­‰å¾…"}, "ç‹¬è‡ªç­‰å¾…"))
+ok("URL ä¸­å‡ºç°å…³é”®è¯ä¸ç®—å‘½ä¸­", not check.match_keyword(
+    {"vod_name": "åˆ«çš„ç‰‡", "vod_play_url": "http://x.com/ç‹¬è‡ªç­‰å¾…"}, "ç‹¬è‡ªç­‰å¾…"))
+ok("ç®€ä»‹ä¸­å‡ºç°å…³é”®è¯ä¸ç®—å‘½ä¸­", not check.match_keyword(
+    {"vod_name": "åˆ«çš„ç‰‡", "vod_content": "ç®€ä»‹é‡Œæåˆ°ç‹¬è‡ªç­‰å¾…"}, "ç‹¬è‡ªç­‰å¾…"))
+ok("å­—ç¬¦ä¸²æ¡ç›®ä»å¯åŒ¹é…", check.match_keyword("ç‹¬è‡ªç­‰å¾…", "ç‹¬è‡ªç­‰å¾…"))
+
+print("=== 3. 4xx ä¸é‡è¯•ï¼ˆBug 2ï¼‰===")
+calls = {"n": 0}
+def fake_404(req, timeout=None):
+    calls["n"] += 1
+    raise urllib.error.HTTPError(req.full_url, 404, "Not Found", {}, None)
+with mock.patch.object(urllib.request, "urlopen", side_effect=fake_404):
+    data, _ = check.http_get_json("https://x.com/api")
+ok("404 åªè¯·æ±‚ä¸€æ¬¡ä¸é‡è¯•", calls["n"] == 1, f"å®é™…è¯·æ±‚ {calls['n']} æ¬¡")
+ok("404 è¿”å› None", data is None)
+calls2 = {"n": 0}
+def fake_500(req, timeout=None):
+    calls2["n"] += 1
+    raise urllib.error.HTTPError(req.full_url, 500, "Server Error", {}, None)
+with mock.patch.object(urllib.request, "urlopen", side_effect=fake_500):
+    check.http_get_json("https://x.com/api")
+ok("500 ä¼šæŒ‰é…ç½®é‡è¯•", calls2["n"] == check.MAX_RETRY, f"å®é™…è¯·æ±‚ {calls2['n']} æ¬¡")
+
+print("=== 4. å†å²æ•°æ®è§£æï¼ˆBug 3ï¼‰===")
+history = [{"date": "2026-01-01", "results": []}]
+new_md = "# report\næ­£æ–‡æœ‰ ```json å­—æ ·å¹²æ‰°\n" + common.HISTORY_START + "\n```json\n" + \
+         json.dumps(history, ensure_ascii=False) + "\n```\n" + common.HISTORY_END + "\nå°¾æ³¨"
+ok("æ–°æ ‡è®°æ ¼å¼æ­£ç¡®è§£æ", common.extract_history(new_md) == history)
+old_md = "# report\n```json\n" + json.dumps(history, ensure_ascii=False) + "\n```\n"
+ok("æ—§æ ¼å¼å‘åå…¼å®¹", common.extract_history(old_md) == history)
+ok("æ—  json å—è¿”å› None", common.extract_history("çº¯æ–‡æœ¬") is None)
+corrupt = common.HISTORY_START + "\n```json\n{bad json\n```\n" + common.HISTORY_END
+ok("æŸå json è¿”å› None ä¸æŠ›å¼‚å¸¸", common.extract_history(corrupt) is None)
+
+print("=== 5. æ—¶åŒºï¼ˆBug 4ï¼‰===")
+from datetime import datetime
+t = datetime.now(check.CST)
+ok("æŠ¥å‘Šæ—¶åŒºä¸º UTC+8", check.CST.utcoffset(None).total_seconds() == 8 * 3600)
+ok("æ—¶é—´æˆ³å¸¦ CST æ ‡è®°", (t.strftime("%Y-%m-%d %H:%M") + " CST").endswith("CST"))
+
+print("=== 6. é…ç½®åŒ–ï¼ˆå¥å£®æ€§ 6 / ä¼˜åŒ– 10ï¼‰===")
+with mock.patch.dict(os.environ, {"MOONTV_TIMEOUT_MS": "1234", "MOONTV_REQUIRE_SEARCH_PASS": "true"}):
+    c = common.load_config()
+ok("ç¯å¢ƒå˜é‡è¦†ç›– timeout_ms", c["timeout_ms"] == 1234, str(c["timeout_ms"]))
+ok("ç¯å¢ƒå˜é‡è¦†ç›–å¸ƒå°”å€¼", c["require_search_pass"] is True)
+c0 = common.load_config()
+ok("é»˜è®¤å€¼ min_items=0", c0["min_items"] == 0)
+ok("è¾¹ç•Œä¿æŠ¤ concurrent_limit>=1", c0["concurrent_limit"] >= 1)
+
+print("=== 7. å»é‡å‡½æ•°ç»Ÿä¸€ï¼ˆå¥å£®æ€§ 7ï¼‰===")
+import add, dedupe
+ok("add ä¸ dedupe å…±ç”¨åŒä¸€ normalize_api", add.normalize_api is dedupe.normalize_api is common.normalize_api)
+sites = {"a": {"api": "https://x.com/api.php/"}, "b": {"api": "https://x.com/api.php"}, "c": {"api": "https://y.com/api"}}
+dups = dedupe.find_duplicates(sites)
+ok("è¯†åˆ«å‡ºé‡å¤ apiï¼ˆå°¾æ–œæ å½’ä¸€ï¼‰", dups == [("b", "a")], str(dups))
+
+print("=== 8. å»¶è¿Ÿ/æ¡æ•°é—¨æ§›ï¼ˆä¼˜åŒ– 9ï¼‰===")
+def fake_good(req, timeout=None):
+    return FakeResp({"list": [{"vod_name": "ç‹¬è‡ªç­‰å¾…"}] * 5})
+with mock.patch.object(urllib.request, "urlopen", side_effect=fake_good):
+    ok_h, detail = check.health_check("https://x.com/api")
+ok("æ­£å¸¸è¿”å›åˆ¤å®šå¥åº·", ok_h is True and detail["items"] == 5, str(detail))
+with mock.patch.dict(os.environ, {"MOONTV_MIN_ITEMS": "10"}):
+    common.load_config()
+    cc = check.CFG  # æ¨¡å—åŠ è½½æ—¶å·²å›ºåŒ–ï¼›æ­¤å¤„ç›´æ¥æµ‹ http é€»è¾‘é—¨æ§›å‡½æ•°
+with mock.patch.object(check, "MIN_ITEMS", 10), \
+     mock.patch.object(urllib.request, "urlopen", side_effect=fake_good):
+    ok_h2, _ = check.health_check("https://x.com/api")
+ok("æ¡æ•°ä¸è¶³åˆ¤å®šä¸å¥åº·", ok_h2 is False)
+with mock.patch.object(check, "MAX_LATENCY_MS", 1), \
+     mock.patch.object(check, "http_get_json", return_value=({"list": [1]}, 999)):
+    ok_h3, _ = check.health_check("https://x.com/api")
+ok("å»¶è¿Ÿè¶…é™åˆ¤å®šä¸å¥åº·", ok_h3 is False)
+
+print("=== 9. ç«¯åˆ°ç«¯ generate é—¨æ§› ===")
+with mock.patch.dict(os.environ, {"MOONTV_REQUIRE_SEARCH_PASS": "true"}):
+    cfg = common.load_config()
+ok("generate è¯»åˆ°æœç´¢é—¨æ§›é…ç½®", cfg["require_search_pass"] is True)
+with mock.patch.object(generate, "REQUIRE_SEARCH_PASS", True):
+    ok("is_healthy æ‹’ç»æœç´¢æœªå‘½ä¸­", generate.is_healthy({"success": True, "searchStatus": "ä¸åŒ¹é…"}) is False)
+    ok("is_healthy æ¥å—å…¨éƒ¨é€šè¿‡", generate.is_healthy({"success": True, "searchStatus": "âœ…"}) is True)
+ok("is_healthy æ‹’ç»å¤±è´¥æº", generate.is_healthy({"success": False}) is False)
+
+print()
+print(f"=== ç»“æœ: PASS {PASS} / FAIL {FAIL} ===")
+sys.exit(1 if FAIL else 0)

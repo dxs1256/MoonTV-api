@@ -1,53 +1,142 @@
-r‰íz{HÈKİ\Ü‹Øš[‹Ù[ˆ]ÛŒÂˆÈJ‹HÛÙ[™Îˆ]‹NJ‹Bˆˆˆ¹ak9alyméyamûï&•T“9¢ï9£©xà zacyïkº+îùcå¸à yc¡¹cì¹¥l9£kº)èù§¤8à PTH:)á:# ùc%¸à ‚‚º(ªÈÚXÚËœHÈÙ[™\˜]KœHÈYœHÈY\KœH9alyå*;ï#:`oùacz`.ú/¤y¯ ¹éîøà ‚ˆˆˆ‚š[\ÜœÛÛ‚š[\ÜÜÂš[\Ü\›X‹œ\œÙB‚TÑWÑTˆHÜËœ]™\›˜[YJÜËœ]˜XœÜ]
-×Ùš[W×ÊJBÓÓ‘’Q×ÔUHÜËœ]š›Ú[ŠTÑWÑT‹˜ÛÛ™šYËšœÛÛˆŠB‚ˆÈ™\Ü›Y9.+yc¡¹cì¹¥l9£k¹æ¡9.$ùå*9¨!ú+¬;ï#:`oùacy.#¹«hù¥¡ù.+yæ¡œÛÛˆ9­íù­á‚’TÕÔ–WÔÕT•HKKHTÕÔ–WÒ”ÓÓ—ÔÕT•KOˆ‚’TÕÔ–WÑS‘HKKHTÕÔ–WÒ”ÓÓ—ÑS‘KOˆ‚‚‘QUSÈHÂˆœÙX\˜ÚÚÙ^]ÛÜ™ˆ¹âë:!ê¹ëbyo¡H‹ˆ[Y[İ]Û\ÈˆLˆ˜ÛÛ˜İ\œ™[Û[Z]ˆLˆ›X^Ü™]HˆËˆœ™]WÙ[^WÛ\ÈˆLˆ›X^Ù^\ÈˆÌˆØ\›—Üİ™XZÈˆËˆ™ÛØ˜[İ[Y[İ]ÜÈˆÌˆ›Z[—Ú][\ÈˆÈH9.#yd+ùå*º/å9fç¹§hy¥lºeê9©æÂˆ›X^Û][˜ŞWÛ\ÈˆÈH9.#yd+ùå*¹dãyn¥9níº/çÈºeê9©æÂˆœ™\]Z\™WÜÙX\˜ÚÜ\ÜÈˆ˜[ÙKŸB‚ˆÈ9ã«ùh ùcæ:aãú)¡¹æå¹¦(9l!;ï"9/&9ab9î©újæ9.£ˆÛÛ™šYËšœÛÛ»ï"B‘S•—ÓPTHÂˆœÙX\˜ÚÚÙ^]ÛÜ™ˆ“SÓÓ•—ÔÑPTÒÒÑVUÓÔ‘‹ˆ[Y[İ]Û\Èˆ“SÓÓ•—ÕSQSÕUÓTÈ‹ˆ˜ÛÛ˜İ\œ™[Û[Z]ˆ“SÓÓ•—ĞÓÓÕT”‘S•ÓSRU‹ˆ›X^Ü™]Hˆ“SÓÓ•—ÓPVÔ‘U–H‹ˆœ™]WÙ[^WÛ\Èˆ“SÓÓ•—Ô‘U–WÑSVWÓTÈ‹ˆ›X^Ù^\Èˆ“SÓÓ•—ÓPVÑVTÈ‹ˆØ\›—Üİ™XZÈˆ“SÓÓ•—ÕĞT“—ÔÕ‘PRÈ‹ˆ™ÛØ˜[İ[Y[İ]ÜÈˆ“SÓÓ•—ÑÓĞSÕSQSÕUÔÈ‹ˆ›Z[—Ú][\Èˆ“SÓÓ•—ÓRS—ÒUSTÈ‹ˆ›X^Û][˜ŞWÛ\Èˆ“SÓÓ•—ÓPVÓUSÖWÓTÈ‹ˆœ™\]Z\™WÜÙX\˜ÚÜ\ÜÈˆ“SÓÓ•—Ô‘TURT‘WÔÑPTÒÔTÔÈ‹ŸB‚“ÓÓÒÑVTÈHÈœ™\]Z\™WÜÙX\˜ÚÜ\ÜÈŸB’S•ÒÑVTÈHÂˆ[Y[İ]Û\È‹˜ÛÛ˜İ\œ™[Û[Z]‹›X^Ü™]H‹œ™]WÙ[^WÛ\È‹ˆ›X^Ù^\È‹Ø\›—Üİ™XZÈ‹™ÛØ˜[İ[Y[İ]ÜÈ‹›Z[—Ú][\È‹›X^Û][˜ŞWÛ\È‹ŸB‚‚™YˆØYØÛÛ™šYÊ
-N‚ˆˆˆºacyïk¹/&9ab9î©ûï&¹ã«ùh ùcæ:aãÈˆÛÛ™šYËšœÛÛˆˆ9a¡yïkºnæ:+©9`/8à ˆˆˆ‚ˆÙ™ÈHXİ
-QUSÊBˆYˆÜËœ]™^\İÊÓÓ‘’Q×ÔU
-N‚ˆN‚ˆÚ]Ü[ŠÓÓ‘’Q×ÔUœˆ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆ\Ù\ˆHœÛÛ‹›ØY
-ŠBˆYˆ\Ú[œİ[˜ÙJ\Ù\‹Xİ
-N‚ˆ›ÜˆËˆ[ˆ\Ù\‹š][\Ê
-N‚ˆYˆÈ[ˆÙ™Î‚ˆÙ™ÖÚ×HH‚ˆ^Ù\
-ÔÑ\œ›Ü‹˜[YQ\œ›ÜŠN‚ˆ\ÜÂˆ›ÜˆÙ^K[ˆ[ˆS•—ÓPTš][\Ê
-N‚ˆYˆ[ˆ[ˆÜË™[š\›Û‚ˆ˜]ÈHÜË™[š\›Û–Ù[—BˆN‚ˆYˆÙ^H[ˆ“ÓÓÒÑVTÎ‚ˆÙ™ÖÚÙ^WHH˜]Ëœİš\
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""å…¬å…±å·¥å…·ï¼šURL æ‹¼æ¥ã€é…ç½®è¯»å–ã€å†å²æ•°æ®è§£æã€API è§„èŒƒåŒ–ã€‚
 
-K›İÙ\Š
-H[ˆ
-ŒH‹YH‹Y\È‹›ÛˆŠBˆ[YˆÙ^H[ˆS•ÒÑVTÎ‚ˆÙ™ÖÚÙ^WHH[
-˜]ÊBˆ[ÙN‚ˆÙ™ÖÚÙ^WHH˜]Âˆ^Ù\˜[YQ\œ›Ü‚ˆ\ÜÂˆÈ:/®yåc9/çy¢©;ï&ºf,¹«hºacyïk¹¢¢¹nm¹cäKúaãz+åz, ù¢$9¢%º-'ù¥lˆ›ÜˆÙ^H[ˆ
-[Y[İ]Û\È‹˜ÛÛ˜İ\œ™[Û[Z]‹›X^Ü™]H‹›X^Ù^\È‹ˆØ\›—Üİ™XZÈ‹™ÛØ˜[İ[Y[İ]ÜÈŠN‚ˆÙ™ÖÚÙ^WHHX^
-K[
-Ù™ÖÚÙ^WJJBˆÙ™ÖÈœ™]WÙ[^WÛ\È—HHX^
-[
-Ù™ÖÈœ™]WÙ[^WÛ\È—JJBˆ›ÜˆÙ^H[ˆ
-›Z[—Ú][\È‹›X^Û][˜ŞWÛ\ÈŠN‚ˆÙ™ÖÚÙ^WHHX^
-[
-Ù™ÖÚÙ^WJJBˆÙ™ÖÈœ™\]Z\™WÜÙX\˜ÚÜ\ÜÈ—HH›ÛÛ
-Ù™ÖÈœ™\]Z\™WÜÙX\˜ÚÜ\ÜÈ—JBˆÙ™ÖÈœÙX\˜ÚÚÙ^]ÛÜ™—HHİŠÙ™ÖÈœÙX\˜ÚÚÙ^]ÛÜ™—JBˆ™]\›ˆÙ™Â‚‚™Yˆ›Ü›X[^™WØ\J\›
-N‚ˆˆˆ¹å*9.£¹«å:/ ùæ¡:)á:# ùc%»ï&¹c®úi¥¹l/¹ên¹æoxà yc®ù§*ùl/¹¥§9§h8à ˆˆˆ‚ˆ™]\›ˆİŠ\›ÜˆˆŠKœİš\
+è¢« check.py / generate.py / add.py / dedupe.py å…±ç”¨ï¼Œé¿å…é€»è¾‘æ¼‚ç§»ã€‚
+"""
+import json
+import os
+import urllib.parse
 
-Kœœİš\
-‹ÈŠB‚‚™YˆZ[İ\›
-\K\˜[\ÊN‚ˆˆˆ¹g*\H9."º/ïyb¨9§éz+è¹cà¹¥l;ï#9«hùèk¹i!9ä!ˆ\H9.+ymì¹§"yæ¡]Y\{ï":`oùacycã:eë¹cíûï"xà ‚‚ˆ\˜[\È9cëù..ˆXİ9¢%ˆÊËŠK‹‹—xà ‚ˆˆˆ‚ˆ\ÈH\›X‹œ\œÙK\›Ü]
-\JBˆ]Y\HH\›X‹œ\œÙKœ\œÙWÜ\Û
-\Ëœ]Y\KÙY\Ø›[š×İ˜[Y\ÏUYJBˆYˆ\Ø]Š\˜[\Ëš][\ÈŠN‚ˆ\˜[\ÈH\İ
-\˜[\Ëš][\Ê
-JBˆ\˜[\ÈHÊİŠÊKİŠŠJH›ÜˆËˆ[ˆ\˜[\×Bˆ›ÜˆËˆ[ˆ\˜[\Î‚ˆÈ9d#9d#ycà¹¥l:)¡¹æå»ï#:`oùaczaãyi#Bˆ]Y\HHÊZË]ŠH›ÜˆZË]ˆ[ˆ]Y\HYˆZÈOH×Bˆ]Y\K˜\[™
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+CONFIG_PATH = os.path.join(BASE_DIR, "config.json")
 
-ËŠJBˆ™]\›ˆ\›X‹œ\œÙK\›[œÜ]
+# report.md ä¸­å†å²æ•°æ®çš„ä¸“ç”¨æ ‡è®°ï¼Œé¿å…ä¸æ­£æ–‡ä¸­çš„ ```json æ··æ·†
+HISTORY_START = "<!-- HISTORY_JSON_START -->"
+HISTORY_END = "<!-- HISTORY_JSON_END -->"
 
-ˆ\ËœØÚ[YK\Ë›™]ØË\Ëœ]ˆ\›X‹œ\œÙK\›[˜ÛÙJ]Y\JK\Ë™œ˜YÛY[ˆ
-JB‚‚™Yˆ^˜XİÚ\İÜJ^
-N‚ˆˆˆ¹.ãˆ™\Ü›Y9¥¡ù§+9.+y`iyhë¹£ä9cå¹c¡¹cìˆ”ÓÓˆ9¥l9îá;ï&ùi,z-)z/å9fçˆ›Û™xà ‚‚ˆ9/&9ab9/oùå*9.$ùå*9¨!ú+¬;ï&ù¢o¹.#yb,9¥í¹fçº` 9b,9§ 9d#¹. 9.*ˆœÛÛˆ9fí9¨#ûï"9d$yd#¹ao9k®y¥éù¢©ydb»ï"xà ‚ˆˆˆ‚ˆYˆ›İ^‚ˆ™]\›ˆ›Û™BˆYˆTÕÔ–WÔÕT•[ˆ^[™TÕÔ–WÑS‘[ˆ^‚ˆ›ØÚÈH^œÜ]
-TÕÔ–WÔÕT•JVÌWKœÜ]
-TÕÔ–WÑS‘JVÌKœİš\
+DEFAULTS = {
+    "search_keyword": "ç‹¬è‡ªç­‰å¾…",
+    "timeout_ms": 10000,
+    "concurrent_limit": 10,
+    "max_retry": 3,
+    "retry_delay_ms": 500,
+    "max_days": 30,
+    "warn_streak": 3,
+    "global_timeout_s": 300,
+    "min_items": 0,        # 0 = ä¸å¯ç”¨"è¿”å›æ¡æ•°"é—¨æ§›
+    "max_latency_ms": 0,   # 0 = ä¸å¯ç”¨"å“åº”å»¶è¿Ÿ"é—¨æ§›
+    "require_search_pass": False,
+}
 
-BˆYˆ›ØÚËœİ\İÚ]
-˜œÛÛˆŠN‚ˆ›ØÚÈH›ØÚÖÛ[Š˜œÛÛˆŠN—Kœİš\
+# ç¯å¢ƒå˜é‡è¦†ç›–æ˜ å°„ï¼ˆä¼˜å…ˆçº§é«˜äº config.jsonï¼‰
+ENV_MAP = {
+    "search_keyword": "MOONTV_SEARCH_KEYWORD",
+    "timeout_ms": "MOONTV_TIMEOUT_MS",
+    "concurrent_limit": "MOONTV_CONCURRENT_LIMIT",
+    "max_retry": "MOONTV_MAX_RETRY",
+    "retry_delay_ms": "MOONTV_RETRY_DELAY_MS",
+    "max_days": "MOONTV_MAX_DAYS",
+    "warn_streak": "MOONTV_WARN_STREAK",
+    "global_timeout_s": "MOONTV_GLOBAL_TIMEOUT_S",
+    "min_items": "MOONTV_MIN_ITEMS",
+    "max_latency_ms": "MOONTV_MAX_LATENCY_MS",
+    "require_search_pass": "MOONTV_REQUIRE_SEARCH_PASS",
+}
 
-BˆYˆ›ØÚË™[™İÚ]
-˜ŠN‚ˆ›ØÚÈH›ØÚÖÎ‹L×Kœİš\
+BOOL_KEYS = {"require_search_pass"}
+INT_KEYS = {
+    "timeout_ms", "concurrent_limit", "max_retry", "retry_delay_ms",
+    "max_days", "warn_streak", "global_timeout_s", "min_items", "max_latency_ms",
+}
 
-BˆN‚ˆ]HHœÛÛ‹›ØYÊ›ØÚÊBˆ™]\›ˆ]HYˆ\Ú[œİ[˜ÙJ]K\İ
-H[ÙH›Û™Bˆ^Ù\˜[YQ\œ›Ü‚ˆ™]\›ˆ›Û™BˆX\šÙ\ˆH˜œÛÛ—ˆ‚ˆYˆX\šÙ\ˆ›İ[ˆ^‚ˆ™]\›ˆ›Û™Bˆ›ØÚÈH^œÜ]
-X\šÙ\ŠVËLWKœÜ]
-—˜‹JVÌBˆN‚ˆ]HHœÛÛ‹›ØYÊ›ØÚÊBˆ™]\›ˆ]HYˆ\Ú[œİ[˜ÙJ]K\İ
-H[ÙH›Û™Bˆ^Ù\˜[YQ\œ›Ü‚ˆ™]\›ˆ›Û™B
+
+def load_config():
+    """é…ç½®ä¼˜å…ˆçº§ï¼šç¯å¢ƒå˜é‡ > config.json > å†…ç½®é»˜è®¤å€¼ã€‚"""
+    cfg = dict(DEFAULTS)
+    if os.path.exists(CONFIG_PATH):
+        try:
+            with open(CONFIG_PATH, "r", encoding="utf-8") as f:
+                user = json.load(f)
+            if isinstance(user, dict):
+                for k, v in user.items():
+                    if k in cfg:
+                        cfg[k] = v
+        except (OSError, ValueError):
+            pass
+    for key, env in ENV_MAP.items():
+        if env in os.environ:
+            raw = os.environ[env]
+            try:
+                if key in BOOL_KEYS:
+                    cfg[key] = raw.strip().lower() in ("1", "true", "yes", "on")
+                elif key in INT_KEYS:
+                    cfg[key] = int(raw)
+                else:
+                    cfg[key] = raw
+            except ValueError:
+                pass
+    # è¾¹ç•Œä¿æŠ¤ï¼šé˜²æ­¢é…ç½®æŠŠå¹¶å‘/é‡è¯•è°ƒæˆ 0 æˆ–è´Ÿæ•°
+    for key in ("timeout_ms", "concurrent_limit", "max_retry", "max_days",
+                "warn_streak", "global_timeout_s"):
+        cfg[key] = max(1, int(cfg[key]))
+    cfg["retry_delay_ms"] = max(0, int(cfg["retry_delay_ms"]))
+    for key in ("min_items", "max_latency_ms"):
+        cfg[key] = max(0, int(cfg[key]))
+    cfg["require_search_pass"] = bool(cfg["require_search_pass"])
+    cfg["search_keyword"] = str(cfg["search_keyword"])
+    return cfg
+
+
+def normalize_api(url):
+    """ç”¨äºæ¯”è¾ƒçš„è§„èŒƒåŒ–ï¼šå»é¦–å°¾ç©ºç™½ã€å»æœ«å°¾æ–œæ ã€‚"""
+    return str(url or "").strip().rstrip("/")
+
+
+def build_url(api, params):
+    """åœ¨ api ä¸Šè¿½åŠ æŸ¥è¯¢å‚æ•°ï¼Œæ­£ç¡®å¤„ç† api ä¸­å·²æœ‰çš„ queryï¼ˆé¿å…åŒé—®å·ï¼‰ã€‚
+
+    params å¯ä¸º dict æˆ– [(k, v), ...]ã€‚
+    """
+    parts = urllib.parse.urlsplit(api)
+    query = urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
+    if hasattr(params, "items"):
+        params = list(params.items())
+    params = [(str(k), str(v)) for k, v in params]
+    for k, v in params:
+        # åŒåå‚æ•°è¦†ç›–ï¼Œé¿å…é‡å¤
+        query = [(qk, qv) for qk, qv in query if qk != k]
+        query.append((k, v))
+    return urllib.parse.urlunsplit((
+        parts.scheme, parts.netloc, parts.path,
+        urllib.parse.urlencode(query), parts.fragment,
+    ))
+
+
+def extract_history(text):
+    """ä» report.md æ–‡æœ¬ä¸­å¥å£®æå–å†å² JSON æ•°ç»„ï¼›å¤±è´¥è¿”å› Noneã€‚
+
+    ä¼˜å…ˆä½¿ç”¨ä¸“ç”¨æ ‡è®°ï¼›æ‰¾ä¸åˆ°æ—¶å›é€€åˆ°æœ€åä¸€ä¸ª ```json å›´æ ï¼ˆå‘åå…¼å®¹æ—§æŠ¥å‘Šï¼‰ã€‚
+    """
+    if not text:
+        return None
+    if HISTORY_START in text and HISTORY_END in text:
+        block = text.split(HISTORY_START, 1)[1].split(HISTORY_END, 1)[0].strip()
+        if block.startswith("```json"):
+            block = block[len("```json"):].strip()
+        if block.endswith("```"):
+            block = block[:-3].strip()
+        try:
+            data = json.loads(block)
+            return data if isinstance(data, list) else None
+        except ValueError:
+            return None
+    marker = "```json\n"
+    if marker not in text:
+        return None
+    block = text.split(marker)[-1].split("\n```", 1)[0]
+    try:
+        data = json.loads(block)
+        return data if isinstance(data, list) else None
+    except ValueError:
+        return None

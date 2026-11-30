@@ -1,1 +1,13 @@
-r‰íz{^ÂˆœÙX\˜ÚÚÙ^]ÛÜ™ˆ¹âë:!ê¹ëbyo¡H‹ˆ[Y[İ]Û\ÈˆLˆ˜ÛÛ˜İ\œ™[Û[Z]ˆLˆ›X^Ü™]HˆËˆœ™]WÙ[^WÛ\ÈˆLˆ›X^Ù^\ÈˆÌˆØ\›—Üİ™XZÈˆËˆ™ÛØ˜[İ[Y[İ]ÜÈˆÌˆ›Z[—Ú][\Èˆˆ›X^Û][˜ŞWÛ\Èˆˆœ™\]Z\™WÜÙX\˜ÚÜ\ÜÈˆ˜[ÙBŸB
+{
+  "search_keyword": "ç‹¬è‡ªç­‰å¾…",
+  "timeout_ms": 10000,
+  "concurrent_limit": 10,
+  "max_retry": 3,
+  "retry_delay_ms": 500,
+  "max_days": 30,
+  "warn_streak": 3,
+  "global_timeout_s": 300,
+  "min_items": 0,
+  "max_latency_ms": 0,
+  "require_search_pass": false
+}
