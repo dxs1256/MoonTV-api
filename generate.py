@@ -1,110 +1,41 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""ä» sources.json ç”Ÿæˆå¥åº·ç‰ˆè®¢é˜…ã€‚
+r‰íz{HÈKİ\Ü‹Øš[‹Ù[ˆ]ÛŒÂˆÈJ‹HÛÙ[™Îˆ]‹NJ‹Bˆˆˆ¹.ãˆÛİ\˜Ù\ËšœÛÛˆ9å'ù¢$9`iyn­ùâb:+¨ºf!xà ‚‚¹å*9¬åN‚ˆ]ÛˆÚXÚËœHÈ9ab9¨à9­bûï#9å'ù¢$™\Ü›Yˆ]ÛˆÙ[™\˜]KœHÈ9a£yå'ù¢$\İÚX[KšœÛÛˆ9.#ˆ\İÚX[K‚º+í9¦#‚ˆÛİ\˜Ù\ËšœÛÛˆ9§+:.ªùclùk£9¥m:+¨ºf!zacyïk»ï#9cëùæí9£©y/g9..ˆ”ÓÓˆ:+¨ºf!yg,9g`9/oùå*8à ‚ˆX[H9âb:+îùcåˆ™\Ü›Y9§ :/äy. 9«(y¨à9­bùîäù§§;ï#9cê¹/çyåfy¨à9­bú`&º/áùæ¡9®¤8à ‚ˆ9¨à9­bùi,z-)yæ¡9®¤:!ê¹bª9.ãˆX[H:+¨ºf!y.+y­¢9i,{ï#9 h¹i#yd#º!ê¹bª9fç¹§ixà ‚ˆÛİ\˜Ù\ËšœÛÛˆ9iâùîâ9/çyåfyaj:`ê9®¤;ï#9.#yfè9¨à9­bùi,z-)z #9b(:fi8à ‚‚ˆ9`iyn­úeê9©æûï"ÛÛ™šYËšœÛÛˆÈ9ã«ùh ùcæ:aãÈSÓÓ•—Êˆ9cëúac{ï"{ï&‚ˆH™\]Z\™WÜÙX\˜ÚÜ\ÜÎˆ9¦+ùd)º) y¬`¹¤'9í(¹.gùdoy.+BˆHZ[—Ú][\ÈÈX^Û][˜ŞWÛ\Îˆ:/å9fç¹§hy¥l9."úfdÈ9dãyn¥9níº/çù."ºfd;ï":(j9é.¹.#yd+ùå*;ï"Bˆˆˆ‚š[\ÜœÛÛ‚š[\ÜÜÂ‚™œ›ÛHÛÛ[[Ûˆ[\ÜTÑWÑT‹ØYØÛÛ™šYË^˜XİÚ\İÜB‚”ÓÕTÑT×ÔUHÜËœ]š›Ú[ŠTÑWÑT‹œÛİ\˜Ù\ËšœÛÛˆŠB”‘TÔ•ÔUHÜËœ]š›Ú[ŠTÑWÑT‹œ™\Ü›YŠB‘TÕÑTˆHÜËœ]š›Ú[ŠTÑWÑT‹™\İŠB‚Ñ‘ÈHØYØÛÛ™šYÊ
+BĞPÒWÕSQWÒÑVHH˜ØXÚWİ[YH‚”ÒUT×ÒÑVHH˜\WÜÚ]H‚”‘TURT‘WÔÑPTÒÔTÔÈHÑ‘ÖÈœ™\]Z\™WÜÙX\˜ÚÜ\ÜÈ—B“RS—ÒUSTÈHÑ‘ÖÈ›Z[—Ú][\È—B“PVÓUSÖWÓTÈHÑ‘ÖÈ›X^Û][˜ŞWÛ\È—B‚NĞSP‘UHŒLŒÍMÎPPÑQ‘Ò’ÓS”T”ÕU•ÖV˜X˜ÙY™ÚZšÛ[›Ü\œİ]Ş^ˆ‚‚‚™YˆØYÜÛİ\˜Ù\Ê
+N‚ˆÚ]Ü[ŠÓÕTÑT×ÔUœˆ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆ™]\›ˆœÛÛ‹›ØY
+ŠB‚‚™YˆØYÛ]\İÜ™\İ[Ê
+N‚ˆˆˆº+îùcåˆ™\Ü›Y9.+y§ :/äy. 9«(y¨à9­bùîäù§§;ï#:/å9fçˆÚÙ^Nˆ9îäù§§{ï&ù¥è9¥l9£kº/å9fçˆ›Û™xà ˆˆˆ‚ˆYˆ›İÜËœ]™^\İÊ‘TÔ•ÔU
+N‚ˆ™]\›ˆ›Û™BˆÚ]Ü[Š‘TÔ•ÔUœˆ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆ\İÜHH^˜XİÚ\İÜJ‹œ™XY
 
-ç”¨æ³•:
-    python check.py      # å…ˆæ£€æµ‹ï¼Œç”Ÿæˆ report.md
-    python generate.py   # å†ç”Ÿæˆ dist/healthy.json ä¸ dist/healthy.txt
-
-è¯´æ˜:
-    sources.json æœ¬èº«å³å®Œæ•´è®¢é˜…é…ç½®ï¼Œå¯ç›´æ¥ä½œä¸º JSON è®¢é˜…åœ°å€ä½¿ç”¨ã€‚
-    healthy ç‰ˆè¯»å– report.md æœ€è¿‘ä¸€æ¬¡æ£€æµ‹ç»“æœï¼Œåªä¿ç•™æ£€æµ‹é€šè¿‡çš„æºã€‚
-    æ£€æµ‹å¤±è´¥çš„æºè‡ªåŠ¨ä» healthy è®¢é˜…ä¸­æ¶ˆå¤±ï¼Œæ¢å¤åè‡ªåŠ¨å›æ¥ã€‚
-    sources.json å§‹ç»ˆä¿ç•™å…¨éƒ¨æºï¼Œä¸å› æ£€æµ‹å¤±è´¥è€Œåˆ é™¤ã€‚
-"""
-import json
-import os
-
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-SOURCES_PATH = os.path.join(BASE_DIR, "sources.json")
-REPORT_PATH = os.path.join(BASE_DIR, "report.md")
-DIST_DIR = os.path.join(BASE_DIR, "dist")
-
-CACHE_TIME_KEY = "cache_time"
-SITES_KEY = "api_site"
-
-# True: healthy ç‰ˆæœ¬è¦æ±‚æœç´¢ä¹Ÿå‘½ä¸­ï¼ˆsearchStatus == "âœ…"ï¼‰
-# False: åªè¦å¥åº·æ£€æµ‹é€šè¿‡ï¼ˆAPI å¯ç”¨ï¼‰å³å¯
-REQUIRE_SEARCH_PASS = False
-
-B58_ALPHABET = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
-
-
-def load_sources():
-    with open(SOURCES_PATH, "r", encoding="utf-8") as f:
-        return json.load(f)
-
-
-def load_latest_results():
-    """è¯»å– report.md ä¸­æœ€è¿‘ä¸€æ¬¡æ£€æµ‹ç»“æœï¼Œè¿”å› {key: ç»“æœ}ï¼›æ— æ•°æ®è¿”å› Noneã€‚"""
-    if not os.path.exists(REPORT_PATH):
-        return None
-    with open(REPORT_PATH, "r", encoding="utf-8") as f:
-        text = f.read()
-    marker = "```json\n"
-    if marker not in text:
-        return None
-    try:
-        history = json.loads(text.split(marker, 1)[1].split("\n```", 1)[0])
-    except (ValueError, IndexError):
-        return None
-    if not history:
-        return None
-    latest = history[-1].get("results", [])
-    results = {}
-    for row in latest:
-        if "api" not in row:
-            continue
-        results[row.get("key") or row["api"]] = row
-    return results
-
-
-def base58_encode(data):
-    """Bitcoin å­—æ¯è¡¨ Base58 ç¼–ç ï¼Œè¾“å‡ºä¸ bs58.encode ä¸€è‡´ã€‚"""
-    n = int.from_bytes(data, "big")
-    encoded = ""
-    while n > 0:
-        n, rem = divmod(n, 58)
-        encoded = B58_ALPHABET[rem] + encoded
-    leading_zeros = len(data) - len(data.lstrip(b"\x00"))
-    return "1" * leading_zeros + encoded
-
-
-def write_variant(name, config):
-    """å†™å‡º JSON æ–‡ä»¶åŠå¯¹åº”çš„ Base58 è®¢é˜…æ–‡ä»¶ã€‚"""
-    raw = json.dumps(config, ensure_ascii=False, indent=2).encode("utf-8")
-    with open(os.path.join(DIST_DIR, f"{name}.json"), "wb") as f:
-        f.write(raw)
-    with open(os.path.join(DIST_DIR, f"{name}.txt"), "w", encoding="utf-8") as f:
-        f.write(base58_encode(raw))
-
-
-def main():
-    cfg = load_sources()
-    cache_time = cfg.get(CACHE_TIME_KEY, 3600)
-    api_site = cfg.get(SITES_KEY, {})
-
-    latest = load_latest_results()
-    if latest is None:
-        print("âš ï¸ æœªæ‰¾åˆ°æ£€æµ‹æŠ¥å‘Šï¼Œè·³è¿‡ healthy ç”Ÿæˆï¼ˆè¯·å…ˆè¿è¡Œ python check.pyï¼‰")
-        return
-
-    healthy = {}
-    for key, src in api_site.items():
-        result = latest.get(key) or latest.get(src.get("api"))
-        if not result or not result.get("success"):
-            continue
-        if REQUIRE_SEARCH_PASS and result.get("searchStatus") != "âœ…":
-            continue
-        healthy[key] = src
-
-    os.makedirs(DIST_DIR, exist_ok=True)
-    write_variant("healthy", {CACHE_TIME_KEY: cache_time, SITES_KEY: healthy})
-
-    dropped = len(api_site) - len(healthy)
-    print(f"âœ… sources.json å…± {len(api_site)} ä¸ªæº")
-    print(f"   - dist/healthy.json / healthy.txt  å¥åº·ç‰ˆ {len(healthy)} ä¸ªæºï¼ˆå‰”é™¤æ£€æµ‹å¤±è´¥ {dropped} ä¸ªï¼‰")
-
-
-if __name__ == "__main__":
-    main()
+JBˆYˆ›İ\İÜN‚ˆ™]\›ˆ›Û™Bˆ]\İH\İÜVËLWK™Ù]
+œ™\İ[È‹×JBˆ™\İ[ÈHßBˆ›Üˆ›İÈ[ˆ]\İ‚ˆYˆ˜\Hˆ›İ[ˆ›İÎ‚ˆÛÛ[YBˆ™\İ[ÖÜ›İË™Ù]
+šÙ^HŠHÜˆ›İÖÈ˜\H—WHH›İÂˆ™]\›ˆ™\İ[Â‚‚™Yˆ˜\ÙMNÙ[˜ÛÙJ]JN‚ˆˆˆš]ÛÚ[ˆ9keù«ãz(j˜\ÙMN9ï%¹è {ï#:/¤ùaî¹.#ˆœÍN™[˜ÛÙH9. :!í8à ˆˆˆ‚ˆˆH[™œ›ÛWØ]\Ê]K˜šYÈŠBˆ[˜ÛÙYHˆ‚ˆÚ[Hˆˆ‚ˆ‹™[HH]›[Ù
+‹N
+Bˆ[˜ÛÙYHNĞSP‘UÜ™[WH
+È[˜ÛÙYˆXY[™×Ş™\›ÜÈH[Š]JHH[Š]K›İš\
+ˆ—ŠJBˆ™]\›ˆŒHˆ
+ˆXY[™×Ş™\›ÜÈ
+È[˜ÛÙY‚‚™YˆÜš]Wİ˜\šX[
+˜[YKÛÛ™šYÊN‚ˆˆˆ¹a¦yaîˆ”ÓÓˆ9¥¡ù.í¹câ¹kîyn¥9æ¡˜\ÙMN:+¨ºf!y¥¡ù.í¸à ˆˆˆ‚ˆ˜]ÈHœÛÛ‹™[\ÊÛÛ™šYË[œİ\™WØ\ØÚZOQ˜[ÙK[™[LŠK™[˜ÛÙJ]‹NŠBˆÚ]Ü[ŠÜËœ]š›Ú[ŠTÕÑT‹ˆÛ˜[Y_KšœÛÛˆŠKØˆŠH\È‚ˆ‹Üš]J˜]ÊBˆÚ]Ü[ŠÜËœ]š›Ú[ŠTÕÑT‹ˆÛ˜[Y_KŠKÈ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆ‹Üš]J˜\ÙMNÙ[˜ÛÙJ˜]ÊJB‚‚™Yˆ\×ÚX[J™\İ[
+N‚ˆˆˆ¹¨.y£kºacyïkºeê9©æùb)9¥«ycey§hy¨à9­bùîäù§§9¦+ùd)¹ë¥ù`iyn­øà ˆˆˆ‚ˆYˆ›İ™\İ[Üˆ›İ™\İ[™Ù]
+œİXØÙ\ÜÈŠN‚ˆ™]\›ˆ˜[ÙBˆYˆ‘TURT‘WÔÑPTÒÔTÔÈ[™™\İ[™Ù]
+œÙX\˜Úİ]\ÈŠHOH¸§!H‚ˆ™]\›ˆ˜[ÙBˆYˆRS—ÒUSTÈ[™™\İ[™Ù]
+š][\È‹
+HRS—ÒUSTÎ‚ˆ™]\›ˆ˜[ÙBˆYˆPVÓUSÖWÓTÈ[™™\İ[™Ù]
+›][˜ŞWÛ\È‹
+HˆPVÓUSÖWÓTÎ‚ˆ™]\›ˆ˜[ÙBˆ™]\›ˆYB‚‚™YˆXZ[Š
+N‚ˆÙ™ÈHØYÜÛİ\˜Ù\Ê
+BˆØXÚWİ[YHHÙ™Ë™Ù]
+ĞPÒWÕSQWÒÑVKÍŒ
+Bˆ\WÜÚ]HHÙ™Ë™Ù]
+ÒUT×ÒÑVKßJB‚ˆ]\İHØYÛ]\İÜ™\İ[Ê
+BˆYˆ]\İ\È›Û™N‚ˆš[
+¸¦¨;î#È9§*¹¢o¹b,9¨à9­bù¢©ydb»ï#:-ìú/áÈX[H9å'ù¢$;ï":+íùab:/ä:(c]ÛˆÚXÚËœ{ï"HŠBˆ™]\›‚‚ˆX[HHßBˆ›ÜˆÙ^KÜ˜È[ˆ\WÜÚ]Kš][\Ê
+N‚ˆ™\İ[H]\İ™Ù]
+Ù^JHÜˆ]\İ™Ù]
+Ü˜Ë™Ù]
+˜\HŠJBˆYˆ\×ÚX[J™\İ[
+N‚ˆX[VÚÙ^WHHÜ˜Â‚ˆÜË›XZÙY\œÊTÕÑT‹^\İÛÚÏUYJBˆÜš]Wİ˜\šX[
+šX[H‹ĞĞPÒWÕSQWÒÑVNˆØXÚWİ[YKÒUT×ÒÑVNˆX[_JB‚ˆ›ÜYH[Š\WÜÚ]JHH[ŠX[JBˆš[
+ˆ¸§!HÛİ\˜Ù\ËšœÛÛˆ9alHÛ[Š\WÜÚ]J_H9.*¹®¤ŠBˆš[
+ˆˆH\İÚX[KšœÛÛˆÈX[K9`iyn­ùâbÛ[ŠX[J_H9.*¹®¤;ï"9be:fi9¨à9­bùi,z-)HÙ›ÜYH9.*»ï"HŠBˆš[
+ˆˆH:eê9©æÎˆ™\]Z\™WÜÙX\˜ÚÜ\ÜÏ^Ô‘TURT‘WÔÑPTÒÔTÔßK‚ˆˆ›Z[—Ú][\Ï^ÓRS—ÒUSTßKX^Û][˜ŞWÛ\Ï^ÓPVÓUSÖWÓTßHŠB‚‚šYˆ×Û˜[YW×ÈOH—×ÛXZ[—×È‚ˆXZ[Š
+BéÜ¡Ø§¶¬{®

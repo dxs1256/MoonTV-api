@@ -1,72 +1,23 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""æ£€æµ‹å¹¶æ¸…ç† sources.json ä¸­é‡å¤çš„ api åœ°å€ã€‚
+r‰íz{HÈKİ\Ü‹Øš[‹Ù[ˆ]ÛŒÂˆÈJ‹HÛÙ[™Îˆ]‹NJ‹Bˆˆˆ¹¨à9­bùnm¹®!yä!ˆÛİ\˜Ù\ËšœÛÛˆ9.+zaãyi#yæ¡\H9g,9g`8à ‚‚ºaãyi#yb)9k¦»ï&˜\H9c®ù£¢zi¥¹l/¹ên¹æoyd£9§*ùl/¹¥§9§h9d#¹k£9aj9æî9d#8à ‚¹«ãùîá:aãyi#ycê¹/çyåfyë+9. 9.*¹aî¹ã¬9æ¡9®¤;ï#9am¹/fyb(:fi8à ‚‚¹å*9¬åN‚ˆ]ÛˆY\KœHÈ9cê¹¨à9­bûï#9.#y/ë¹¥.y¥¡ù.í‚ˆ]ÛˆY\KœHKX\HÈ9c®úaãynm¹a¦yfçˆÛİ\˜Ù\ËšœÛÛ‚ˆˆˆ‚š[\ÜœÛÛ‚š[\ÜÜÂš[\ÜŞ\Â‚™œ›ÛHÛÛ[[Ûˆ[\ÜTÑWÑT‹›Ü›X[^™WØ\B‚”ÓÕTÑT×ÔUHÜË™[š\›Û‹™Ù]
+”ÓÕTÑT×ÔUŠHÜˆÜËœ]š›Ú[ŠTÑWÑT‹œÛİ\˜Ù\ËšœÛÛˆŠB”ÒUT×ÒÑVHH˜\WÜÚ]H‚‚‚™Yˆš[™Ù\XØ]\Ê\WÜÚ]JN‚ˆˆˆº/å9fçˆÊ:aãyi#ZÙ^K9ë+9. 9«(yaî¹ã¬9æ¡Ù^JK‹‹—{ï#9£"y¥¡ù.íºhn¹n£øà ˆˆˆ‚ˆš\œİÜÙY[ˆHßBˆ\ÈH×Bˆ›ÜˆÙ^KÜ˜È[ˆ\WÜÚ]Kš][\Ê
+N‚ˆ›Ü›HH›Ü›X[^™WØ\JÜ˜Ë™Ù]
+˜\HŠJBˆYˆ›İ›Ü›N‚ˆÛÛ[YBˆYˆ›Ü›H[ˆš\œİÜÙY[‚ˆ\Ë˜\[™
 
-é‡å¤åˆ¤å®šï¼šapi å»æ‰é¦–å°¾ç©ºç™½å’Œæœ«å°¾æ–œæ åå®Œå…¨ç›¸åŒã€‚
-æ¯ç»„é‡å¤åªä¿ç•™ç¬¬ä¸€ä¸ªå‡ºç°çš„æºï¼Œå…¶ä½™åˆ é™¤ã€‚
-
-ç”¨æ³•:
-    python dedupe.py           # åªæ£€æµ‹ï¼Œä¸ä¿®æ”¹æ–‡ä»¶
-    python dedupe.py --apply   # å»é‡å¹¶å†™å› sources.json
-"""
-import json
-import os
-import sys
-
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-SOURCES_PATH = os.environ.get("SOURCES_PATH") or os.path.join(BASE_DIR, "sources.json")
-SITES_KEY = "api_site"
-
-
-def normalize_api(url):
-    """ç”¨äºæ¯”è¾ƒçš„è§„èŒƒåŒ–ï¼šå»é¦–å°¾ç©ºç™½ã€å»æœ«å°¾æ–œæ ã€‚"""
-    return str(url or "").strip().rstrip("/")
-
-
-def find_duplicates(api_site):
-    """è¿”å› [(é‡å¤key, ç¬¬ä¸€æ¬¡å‡ºç°çš„key), ...]ï¼ŒæŒ‰æ–‡ä»¶é¡ºåºã€‚"""
-    first_seen = {}
-    dups = []
-    for key, src in api_site.items():
-        norm = normalize_api(src.get("api"))
-        if not norm:
-            continue
-        if norm in first_seen:
-            dups.append((key, first_seen[norm]))
-        else:
-            first_seen[norm] = key
-    return dups
-
-
-def main():
-    apply = "--apply" in sys.argv[1:]
-    with open(SOURCES_PATH, "r", encoding="utf-8") as f:
-        cfg = json.load(f)
-    api_site = cfg.get(SITES_KEY, {})
-
-    dups = find_duplicates(api_site)
-    if not dups:
-        print(f"âœ… æœªå‘ç°é‡å¤ apiï¼ˆå…± {len(api_site)} ä¸ªæºï¼‰")
-        return
-
-    print(f"å‘ç° {len(dups)} ä¸ªé‡å¤ apiï¼ˆå…± {len(api_site)} ä¸ªæºï¼‰ï¼š")
-    for key, first in dups:
-        print(f"  - [{key}] {api_site[key].get('name', '')}")
-        print(f"      ä¸ [{first}] {api_site[first].get('name', '')} çš„ api ç›¸åŒ")
-        print(f"      {api_site[key].get('api', '')}")
-
-    if not apply:
-        print("\nå½“å‰ä¸ºæ£€æµ‹æ¨¡å¼ï¼Œæœªä¿®æ”¹æ–‡ä»¶ã€‚æ‰§è¡Œå»é‡è¯·è¿è¡Œï¼špython dedupe.py --apply")
-        return
-
-    dup_keys = {key for key, _ in dups}
-    cleaned = {k: v for k, v in api_site.items() if k not in dup_keys}
-    cfg[SITES_KEY] = cleaned
-    with open(SOURCES_PATH, "w", encoding="utf-8") as f:
-        json.dump(cfg, f, ensure_ascii=False, indent=2)
-        f.write("\n")
-    print(f"\nâœ… å·²åˆ é™¤ {len(dup_keys)} ä¸ªé‡å¤é¡¹ï¼Œå‰©ä½™ {len(cleaned)} ä¸ªæº")
-
-
-if __name__ == "__main__":
-    main()
+Ù^Kš\œİÜÙY[–Û›Ü›WJJBˆ[ÙN‚ˆš\œİÜÙY[–Û›Ü›WHHÙ^Bˆ™]\›ˆ\Â‚‚™YˆXZ[Š
+N‚ˆ\HH‹KX\Hˆ[ˆŞ\Ë˜\™İ–ÌN—BˆÚ]Ü[ŠÓÕTÑT×ÔUœˆ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆÙ™ÈHœÛÛ‹›ØY
+ŠBˆ\WÜÚ]HHÙ™Ë™Ù]
+ÒUT×ÒÑVKßJB‚ˆ\ÈHš[™Ù\XØ]\Ê\WÜÚ]JBˆYˆ›İ\Î‚ˆš[
+ˆ¸§!H9§*¹cäyã¬:aãyi#H\{ï"9alHÛ[Š\WÜÚ]J_H9.*¹®¤;ï"HŠBˆ™]\›‚‚ˆš[
+ˆ¹cäyã¬Û[Š\Ê_H9.*ºaãyi#H\{ï"9alHÛ[Š\WÜÚ]J_H9.*¹®¤;ï"{ï&ˆŠBˆ›ÜˆÙ^Kš\œİ[ˆ\Î‚ˆš[
+ˆˆHŞÚÙ^_WHØ\WÜÚ]VÚÙ^WK™Ù]
+	Û˜[YIË	ÉÊ_HŠBˆš[
+ˆˆ9.#ˆŞÙš\œİWHØ\WÜÚ]VÙš\œİK™Ù]
+	Û˜[YIË	ÉÊ_H9æ¡\H9æî9d#ŠBˆš[
+ˆˆØ\WÜÚ]VÚÙ^WK™Ù]
+	Ø\IË	ÉÊ_HŠB‚ˆYˆ›İ\N‚ˆš[
+—¹odùbcy..¹¨à9­bùª(yo#ûï#9§*¹/ë¹¥.y¥¡ù.í¸à ¹¢iú(c9c®úaãz+íú/ä:(c;ï&œ]ÛˆY\KœHKX\HŠBˆ™]\›‚‚ˆ\ÚÙ^\ÈHÚÙ^H›ÜˆÙ^KÈ[ˆ\ßBˆÛX[™YHÚÎˆˆ›ÜˆËˆ[ˆ\WÜÚ]Kš][\Ê
+HYˆÈ›İ[ˆ\ÚÙ^\ßBˆÙ™ÖÔÒUT×ÒÑVWHHÛX[™YˆÚ]Ü[ŠÓÕTÑT×ÔUÈ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆœÛÛ‹™[\
+Ù™Ë‹[œİ\™WØ\ØÚZOQ˜[ÙK[™[LŠBˆ‹Üš]J—ˆŠBˆš[
+ˆ—¸§!H9mì¹b(:fiÛ[Š\ÚÙ^\Ê_H9.*ºaãyi#zhn{ï#9bjy/fHÛ[ŠÛX[™Y
+_H9.*¹®¤ŠB‚‚šYˆ×Û˜[YW×ÈOH—×ÛXZ[—×È‚ˆXZ[Š
+BéÜ¡Ø§¶¬{®

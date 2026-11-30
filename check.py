@@ -1,298 +1,166 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""è§†é¢‘æºå¥åº·æ£€æµ‹è„šæœ¬ã€‚
+r‰íz{HÈKİ\Ü‹Øš[‹Ù[ˆ]ÛŒÂˆÈJ‹HÛÙ[™Îˆ]‹NJ‹Bˆˆˆº)áºh¤y®¤9`iyn­ù¨à9­bú!&¹§+8à ‚‚¹å*9¬åN‚ˆ]ÛˆÚXÚËœHÈ9/oùå*:næ:+©9alúe+º+ã{ï"9cëùg*ÛÛ™šYËšœÛÛˆÈ9ã«ùh ùcæ:aãúacyïk»ï"Bˆ]ÛˆÚXÚËœH¹¢$yæ¡9alúe+º+ãHˆÈ9doy.é:(c:)¡¹æå¹¤'9í(¹alúe+º+ãB‚¹¨à9­bú`.ú/¤N‚ˆH9`iyn­ù¨à9­bÎˆ:+íù¬`ˆØXÏ]šY[Û\İ;ï#9¨(zj£:/å9fçˆ”ÓÓˆ9d*È\İ9¥l9îá;ï": #:gg¹cê¹ç"ÈŒ;ï"BˆH9¤'9í(¹¨à9­bÎˆ:+íù¬`ˆØXÏ]šY[Û\İ	Ùyalúe+º+ã{ï#9¨(zj£9îäù§§9nm¹c.zacH›ÙÛ˜[YBˆH9n)¹­cú)â9fjPxà z-¡y¥í¸à zaãz+åxà ynm¹cäy£©ùb-¸à yaj9l`:-¡y¥í¹/çy¢©ˆH:+¬9oeydãyn¥9níº/çù.#º/å9fç¹§hy¥l;ï#9/¦ÈÙ[™\˜]KœH9`f¹¦í9.)y¨/9æ¡:-*:aãúeê9©æÂ‚º/¤ùaî‚ˆ™\Ü›Y8 %8 %9odùbcyâ­¹  z(j
+È9§ :/äMùi*z-¢ùb¯È
+ÈÌ9i*yc¡¹cì¹¥l9£kŠ”ÓÓŠBˆˆˆ‚š[\ÜœÛÛ‚š[\ÜÜÂš[\ÜŞ\Âš[\Ü[YBš[\Ü\›X‹™\œ›Ü‚š[\Ü\›X‹œ™\]Y\İ™œ›ÛHÛÛ˜İ\œ™[™]\™\È[\Ü™XYÛÛ^Xİ]Ü‹\×ØÛÛ\]YØZ]’T”ÕÑVÑTSÓ‚™œ›ÛH]][YH[\Ü]][YK[Y^›Û™K[YY[B‚™œ›ÛHÛÛ[[Ûˆ[\ÜTÑWÑT‹ÓÓ‘’Q×ÔUTÕÔ–WÔÕT•TÕÔ–WÑS‘™œ›ÛHÛÛ[[Ûˆ[\ÜØYØÛÛ™šYË›Ü›X[^™WØ\KZ[İ\›^˜XİÚ\İÜB‚”ÓÕTÑT×ÔUHÜËœ]š›Ú[ŠTÑWÑT‹œÛİ\˜Ù\ËšœÛÛˆŠB”‘TÔ•ÔUHÜËœ]š›Ú[ŠTÑWÑT‹œ™\Ü›YŠB‚Ñ‘ÈHØYØÛÛ™šYÊ
+B“PVÑVTÈHÑ‘ÖÈ›X^Ù^\È—B•ĞT“—ÔÕ‘PRÈHÑ‘ÖÈØ\›—Üİ™XZÈ—B”ÑPTÒÒÑVUÓÔ‘HŞ\Ë˜\™İ–ÌWHYˆ[ŠŞ\Ë˜\™İŠHˆH[ÙHÑ‘ÖÈœÙX\˜ÚÚÙ^]ÛÜ™—B•SQSÕUÓTÈHÑ‘ÖÈ[Y[İ]Û\È—BÓÓÕT”‘S•ÓSRUHÑ‘ÖÈ˜ÛÛ˜İ\œ™[Û[Z]—B“PVÔ‘U–HHÑ‘ÖÈ›X^Ü™]H—B”‘U–WÑSVWÓTÈHÑ‘ÖÈœ™]WÙ[^WÛ\È—B‘ÓĞSÕSQSÕUÔÈHÑ‘ÖÈ™ÛØ˜[İ[Y[İ]ÜÈ—B“RS—ÒUSTÈHÑ‘ÖÈ›Z[—Ú][\È—B“PVÓUSÖWÓTÈHÑ‘ÖÈ›X^Û][˜ŞWÛ\È—B‚ˆÈ9¢©ydb¹¥íºeí9îçù. 9å*\ÚXKÔÚ[™ÚZ{ï"
+ÌŒ;ï"{ï#9.#ya£y`aú(áy§+9g,9¥íºeí9l,y¦+ÈÔÕÔÕH[Y^›Û™J[YY[Jİ\œÏN
+JB‚•TÑT—ĞQÑS•H
+ˆ“[Şš[KÍKŒ
+Ú[™İÜÈ•LŒÈÚ[È
+H\UÙX’Ú]ÍLÍËŒÍˆ‚ˆŠÒSZÙHÙXÚÛÊHÚ›ÛYKÌLŒ‹ŒŒŒØY˜\šKÍLÍËŒÍˆ‚ŠB‚”ÕUT×ÓÔ‘TˆHÈ¼'æªˆK¸§cˆ‹¸¦¨;î#ÈˆË¸§!Hˆ¼'æªÈˆ_B‚‚™YˆÙÙ]ÚœÛÛŠ\›
+N‚ˆˆˆ¹n)¹­cú)â9fjPH9æ¡ÑU;ï#:/å9fçˆ
+]K][˜ŞWÛ\Ê{ï&ùi,z-)z/å9fçˆ
+›Û™K][˜ŞWÛ\Êxà ‚‚ˆ;ï":fiÍ{ï"y..¹¬.9.aze&z+ëûï#9.#zaãz+å{ï&Í^È9ïdyîç:e&z+ëÈÈ:-¡y¥í¹¢czaãz+åxà ‚ˆˆˆ‚ˆ\İÛ][˜ŞHHˆ›Üˆ][\[ˆ˜[™ÙJKPVÔ‘U–H
+ÈJN‚ˆİ\H[YK›[Û›İÛšXÊ
+BˆN‚ˆ™\HH\›X‹œ™\]Y\İ”™\]Y\İ
+\›XY\œÏ^È•\Ù\‹PYÙ[ˆTÑT—ĞQÑS•JBˆÚ]\›X‹œ™\]Y\İ\›Ü[Š™\K[Y[İ]USQSÕUÓTÈÈL
+H\È™\Ü‚ˆYˆ™\Üœİ]\ÈOHŒ‚ˆ™]\›ˆ›Û™K[
 
-ç”¨æ³•:
-    python check.py                 # ä½¿ç”¨é»˜è®¤å…³é”®è¯
-    python check.py "æˆ‘çš„å…³é”®è¯"     # è‡ªå®šä¹‰æœç´¢å…³é”®è¯
+[YK›[Û›İÛšXÊ
+HHİ\
+H
+ˆL
+Bˆ]HHœÛÛ‹›ØYÊ™\Üœ™XY
 
-æ£€æµ‹é€»è¾‘:
-    - å¥åº·æ£€æµ‹: è¯·æ±‚ ?ac=videolistï¼Œæ ¡éªŒè¿”å› JSON å« list æ•°ç»„ï¼ˆè€Œéåªçœ‹ HTTP 200ï¼‰
-    - æœç´¢æ£€æµ‹: è¯·æ±‚ ?ac=videolist&wd=å…³é”®è¯ï¼Œæ ¡éªŒç»“æœå¹¶åŒ¹é… vod_name
-    - å¸¦æµè§ˆå™¨ UAã€è¶…æ—¶ã€é‡è¯•ã€å¹¶å‘æ§åˆ¶
+K™XÛÙJ]‹N‹šYÛ›Ü™HŠJBˆ™]\›ˆ]K[
 
-è¾“å‡º:
-    report.md   â€”â€” å½“å‰çŠ¶æ€è¡¨ + æœ€è¿‘7å¤©è¶‹åŠ¿ + 30å¤©å†å²æ•°æ®(JSON)
-"""
-import json
-import os
-import sys
-import time
-import urllib.error
-import urllib.parse
-import urllib.request
-from concurrent.futures import ThreadPoolExecutor, as_completed
+[YK›[Û›İÛšXÊ
+HHİ\
+H
+ˆL
+Bˆ^Ù\\›X‹™\œ›Ü‹’\œ›Üˆ\È^Î‚ˆ\İÛ][˜ŞHH[
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-SOURCES_PATH = os.path.join(BASE_DIR, "sources.json")
-REPORT_PATH = os.path.join(BASE_DIR, "report.md")
+[YK›[Û›İÛšXÊ
+HHİ\
+H
+ˆL
+BˆÈ9.+H
+:-¡y¥íŠKÍJ:fd9­`JH9cëúaãz+å{ï#9am¹/fz)á¹..¹¬.9.ayi,z-)BˆYˆH^Ë˜ÛÙHL[™^Ë˜ÛÙH›İ[ˆ
+JN‚ˆ™]\›ˆ›Û™K\İÛ][˜ŞBˆYˆ][\PVÔ‘U–N‚ˆ[YKœÛY\
+‘U–WÑSVWÓTÈÈL
+Bˆ^Ù\
+\›X‹™\œ›Ü‹•T“\œ›Ü‹[Y[İ]\œ›Ü‹˜[YQ\œ›Ü‹ÔÑ\œ›ÜŠN‚ˆ\İÛ][˜ŞHH[
 
-MAX_DAYS = 30
-WARN_STREAK = 3
-SEARCH_KEYWORD = sys.argv[1] if len(sys.argv) > 1 else "ç‹¬è‡ªç­‰å¾…"
-TIMEOUT_MS = 10000
-CONCURRENT_LIMIT = 10
-MAX_RETRY = 3
-RETRY_DELAY_MS = 500
+[YK›[Û›İÛšXÊ
+HHİ\
+H
+ˆL
+BˆYˆ][\PVÔ‘U–N‚ˆ[YKœÛY\
+‘U–WÑSVWÓTÈÈL
+Bˆ™]\›ˆ›Û™K\İÛ][˜ŞB‚‚™YˆX[ØÚXÚÊ\JN‚ˆˆˆ¹`iyn­ù¨à9­bûï&¹¨(zj£\İ9¥l9îá
+È:/å9fç¹§hy¥lùníº/çúeê9©æøà º/å9fçˆ
+ÚË]Z[
+xà ˆˆˆ‚ˆ\›HZ[İ\›
+\KÈ˜XÈˆšY[Û\İŸJBˆ]K][˜ŞHHÙÙ]ÚœÛÛŠ\›
+BˆYˆ›İ\Ú[œİ[˜ÙJ]KXİ
+HÜˆ›İ\Ú[œİ[˜ÙJ]K™Ù]
+›\İŠK\İ
+N‚ˆ™]\›ˆ˜[ÙKÈ›][˜ŞWÛ\Èˆ][˜ŞKš][\ÈˆBˆ][\ÈH[Š]VÈ›\İ—JBˆ]Z[HÈ›][˜ŞWÛ\Èˆ][˜ŞKš][\Èˆ][\ßBˆYˆRS—ÒUSTÈ[™][\ÈRS—ÒUSTÎ‚ˆ™]\›ˆ˜[ÙK]Z[ˆYˆPVÓUSÖWÓTÈ[™][˜ŞHˆPVÓUSÖWÓTÎ‚ˆ™]\›ˆ˜[ÙK]Z[ˆ™]\›ˆYK]Z[‚‚™YˆX]ÚÚÙ^]ÛÜ™
+][KÙ^]ÛÜ™
+N‚ˆˆˆ¹cê¹g*9¦#¹èk¹æ¡9d#yéì9keù«­yc.zacyalúe+º+ã{ï#9.#ya£yå*9¥m9.*ˆ”ÓÓˆ[\9ag9n¥{ï":`oùacz+ëùdoy.+{ï"xà ˆˆˆ‚ˆYˆ\Ú[œİ[˜ÙJ][KİŠN‚ˆ™]\›ˆÙ^]ÛÜ™[ˆ][BˆYˆ\Ú[œİ[˜ÙJ][KXİ
+N‚ˆ™]\›ˆ[JˆÙ^]ÛÜ™[ˆİŠ][K™Ù]
+šY[ˆŠJBˆ›ÜˆšY[[ˆ
+›ÙÛ˜[YH‹›˜[YH‹]HŠBˆ
+Bˆ™]\›ˆ˜[ÙB‚‚™YˆÙX\˜Úİ\İ
+\KÙ^]ÛÜ™
+N‚ˆˆˆ¹¤'9í(¹¨à9­bûï&¹¨(zj£9îäù§§9nm¹b)9¥«ydoy.+xà ˆˆˆ‚ˆ\›HZ[İ\›
+\KÈ˜XÈˆšY[Û\İ‹ÙˆÙ^]ÛÜ™JBˆ]KÈHÙÙ]ÚœÛÛŠ\›
+BˆYˆ›İ\Ú[œİ[˜ÙJ]KXİ
+HÜˆ›İ\Ú[œİ[˜ÙJ]K™Ù]
+›\İŠK\İ
+N‚ˆ™]\›ˆ¸§c‚ˆ][\ÈH]VÈ›\İ—BˆYˆ›İ][\Î‚ˆ™]\›ˆ¹¥è9îäù§§‚ˆ™]\›ˆ¸§!HˆYˆ[JX]ÚÚÙ^]ÛÜ™
+][KÙ^]ÛÜ™
+H›Üˆ][H[ˆ][\ÊH[ÙH¹.#yc.zacH‚‚‚™YˆØ\›—Ù\XØ]\Ê
+N‚ˆˆˆ¹¨à9­bÈÛİ\˜Ù\ËšœÛÛˆ9.+zaãyi#yæ¡\H9nm¹£ä9é.¸à ˆˆˆ‚ˆœ›ÛHY\H[\Üš[™Ù\XØ]\ÂˆÚ]Ü[ŠÓÕTÑT×ÔUœˆ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆÙ™ÈHœÛÛ‹›ØY
+ŠBˆ\ÈHš[™Ù\XØ]\ÊÙ™Ë™Ù]
+˜\WÜÚ]H‹ßJJBˆYˆ\Î‚ˆš[
+ˆ¸¦¨;î#È9¨à9­bùb,Û[Š\Ê_H9.*ºaãyi#H\{ï#9nîº+«º/ä:(c]ÛˆY\KœH9§éyç"ú+é¹ áHŠB‚‚™YˆØYÜÛİ\˜Ù\Ê
+N‚ˆÚ]Ü[ŠÓÕTÑT×ÔUœˆ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆÙ™ÈHœÛÛ‹›ØY
+ŠBˆ™]\›ˆÂˆÂˆšÙ^HˆËˆ›˜[YHˆË™Ù]
+›˜[YH‹ÊKˆ˜\HˆË™Ù]
+˜\H‹ˆŠKˆ™]Z[ˆË™Ù]
+™]Z[‹‹HŠKˆ™\ØX›Yˆ›ÛÛ
+Ë™Ù]
+™\ØX›Y‹˜[ÙJJKˆ˜Y[ˆ›ÛÛ
+Ë™Ù]
+˜Y[‹˜[ÙJJKˆBˆ›ÜˆËÈ[ˆÙ™Ë™Ù]
+˜\WÜÚ]H‹ßJKš][\Ê
+BˆB‚‚™YˆØYÚ\İÜJ
+N‚ˆˆˆ¹.ãˆ™\Ü›Y9.+y`iyhë¹£ä9cå¹c¡¹cì¹¨à9­bù¥l9£kŠ”ÓÓŠxà ˆˆˆ‚ˆYˆ›İÜËœ]™^\İÊ‘TÔ•ÔU
+N‚ˆ™]\›ˆ×BˆÚ]Ü[Š‘TÔ•ÔUœˆ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆ™]\›ˆ^˜XİÚ\İÜJ‹œ™XY
 
-USER_AGENT = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-)
+JHÜˆ×B‚‚™Yˆ[—ØÚXÚÜÊÛİ\˜Ù\ËÙ^]ÛÜ™
+N‚ˆˆˆ¹nm¹cäy¢iú(c9aj:`ê9®¤9æ¡9`iyn­È
+È9¤'9í(¹¨à9­bûï#9n)¹aj9l`:-¡y¥í¹/çy¢©8à ˆˆˆ‚ˆYˆ\ÚÊÜ˜ÊN‚ˆYˆÜ˜ÖÈ™\ØX›Y—N‚ˆ™]\›ˆÊŠœÜ˜ËœİXØÙ\ÜÈˆ˜[ÙKœÙX\˜Úİ]\Èˆ¹¥è9¬åy¤'9í(ˆ‹ˆ›][˜ŞWÛ\Èˆš][\ÈˆBˆÚË]Z[HX[ØÚXÚÊÜ˜ÖÈ˜\H—JBˆÙX\˜ÚHÙX\˜Úİ\İ
+Ü˜ÖÈ˜\H—KÙ^]ÛÜ™
+Bˆ™]\›ˆÊŠœÜ˜ËœİXØÙ\ÜÈˆÚËœÙX\˜Úİ]\ÈˆÙX\˜Úˆ›][˜ŞWÛ\Èˆ]Z[È›][˜ŞWÛ\È—Kš][\Èˆ]Z[Èš][\È—_B‚ˆ™\İ[ÈHßBˆ]\™\ÈHßBˆÚ]™XYÛÛ^Xİ]ÜŠX^İÛÜšÙ\œÏPÓÓÕT”‘S•ÓSRU
+H\ÈÛÛ‚ˆN‚ˆ›ÜˆÜ˜È[ˆÛİ\˜Ù\Î‚ˆ]\™\ÖÜÛÛœİX›Z]
+\ÚËÜ˜ÊWHHÜ˜ÂˆÛ™KÈHØZ]
+]\™\Ë[Y[İ]QÓĞSÕSQSÕUÔËˆ™]\›—İÚ[Q’T”ÕÑVÑTSÓŠBˆ›Üˆ][ˆÛ™N‚ˆÜ˜ÈH]\™\ÖÙ]BˆN‚ˆ™\İ[ÖÜÜ˜ÖÈšÙ^H—WHH]œ™\İ[
 
-STATUS_ORDER = {"ğŸš¨": 1, "âŒ": 2, "âš ï¸": 3, "âœ…": 4, "ğŸš«": 5}
+Bˆ^Ù\^Ù\[Ûˆ\È^Î‚ˆ™\İ[ÖÜÜ˜ÖÈšÙ^H—WHHÊŠœÜ˜ËœİXØÙ\ÜÈˆ˜[ÙKˆœÙX\˜Úİ]\ÈˆİŠ^ÊKˆ›][˜ŞWÛ\Èˆš][\ÈˆBˆÈ9aj9l`:-¡y¥í»ï&¹§*¹k£9¢$9æ¡9®¤9¨!ú+¬9..¹i,z-){ï#9nm¹cå¹­¢9amˆ]\™Bˆ›Üˆ]Ü˜È[ˆ]\™\Ëš][\Ê
+N‚ˆYˆÜ˜ÖÈšÙ^H—H›İ[ˆ™\İ[Î‚ˆ]˜Ø[˜Ù[
 
+Bˆ™\İ[ÖÜÜ˜ÖÈšÙ^H—WHHÊŠœÜ˜ËœİXØÙ\ÜÈˆ˜[ÙKˆœÙX\˜Úİ]\Èˆ¹aj9l`:-¡y¥íˆ‹ˆ›][˜ŞWÛ\Èˆš][\ÈˆBˆ^Ù\^Ù\[Û‚ˆ›ÜˆÜ˜È[ˆÛİ\˜Ù\Î‚ˆ™\İ[ËœÙ]Y˜][
+Ü˜ÖÈšÙ^H—KÊŠœÜ˜ËœİXØÙ\ÜÈˆ˜[ÙKˆœÙX\˜Úİ]\Èˆ¹¨à9­bùo ¹n.‹ˆ›][˜ŞWÛ\Èˆš][\ÈˆJBˆ™]\›ˆ™\İ[Â‚‚™Yˆš[™Ú\İÜWÜ›İÊ^KÜ˜ÊN‚ˆˆˆ¹g*9c¡¹cìº+¬9oey.+y§éy¢o¹§ä9.*¹®¤;ï&¹/&9ab9£"HÙ^{ï#9¥éù¥l9£k¹fçº` 9b,\xà ˆˆˆ‚ˆ›İÜÈH^K™Ù]
+œ™\İ[È‹×JBˆÙ^HHÜ˜Ë™Ù]
+šÙ^HŠBˆYˆÙ^N‚ˆ›İÈH™^
 
-def http_get_json(url):
-    """å¸¦æµè§ˆå™¨ UA çš„ GET è¯·æ±‚ï¼Œè¿”å›è§£æåçš„ JSONï¼›å¤±è´¥è¿”å› Noneã€‚"""
-    for attempt in range(1, MAX_RETRY + 1):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(req, timeout=TIMEOUT_MS / 1000) as resp:
-                if resp.status != 200:
-                    return None
-                return json.loads(resp.read().decode("utf-8", "ignore"))
-        except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError,
-                ValueError, OSError):
-            if attempt < MAX_RETRY:
-                time.sleep(RETRY_DELAY_MS / 1000)
-    return None
+›Üˆ[ˆ›İÜÈYˆ™Ù]
+šÙ^HŠHOHÙ^JK›Û™JBˆYˆ›İÈ\È›İ›Û™N‚ˆ™]\›ˆ›İÂˆ™]\›ˆ™^
 
-
-def health_check(api):
-    """å¥åº·æ£€æµ‹ï¼šè¯·æ±‚ ?ac=videolistï¼Œæ ¡éªŒè¿”å› JSON å« list æ•°ç»„ã€‚"""
-    data = http_get_json(api + "?ac=videolist")
-    return isinstance(data, dict) and isinstance(data.get("list"), list)
-
-
-def match_keyword(item, keyword):
-    """åˆ¤æ–­å•ä¸ªç»“æœæ˜¯å¦å‘½ä¸­å…³é”®è¯ã€‚"""
-    if isinstance(item, str):
-        return keyword in item
-    if isinstance(item, dict):
-        for field in ("vod_name", "name", "title"):
-            if keyword in str(item.get(field, "")):
-                return True
-        return keyword in json.dumps(item, ensure_ascii=False)
-    return False
-
-
-def search_test(api, keyword):
-    """æœç´¢æ£€æµ‹ï¼šè¯·æ±‚ ?ac=videolist&wd=ï¼Œæ ¡éªŒç»“æœå¹¶åˆ¤æ–­å‘½ä¸­ã€‚"""
-    url = api + "?ac=videolist&wd=" + urllib.parse.quote(keyword)
-    data = http_get_json(url)
-    if not isinstance(data, dict) or not isinstance(data.get("list"), list):
-        return "âŒ"
-    items = data["list"]
-    if not items:
-        return "æ— ç»“æœ"
-    return "âœ…" if any(match_keyword(item, keyword) for item in items) else "ä¸åŒ¹é…"
-
-
-def warn_duplicates():
-    """æ£€æµ‹ sources.json ä¸­é‡å¤çš„ api å¹¶æç¤ºã€‚"""
-    from dedupe import find_duplicates
-    with open(SOURCES_PATH, "r", encoding="utf-8") as f:
-        cfg = json.load(f)
-    dups = find_duplicates(cfg.get("api_site", {}))
-    if dups:
-        print(f"âš ï¸ æ£€æµ‹åˆ° {len(dups)} ä¸ªé‡å¤ apiï¼Œå»ºè®®è¿è¡Œ python dedupe.py æŸ¥çœ‹è¯¦æƒ…")
-
-
-def load_sources():
-    with open(SOURCES_PATH, "r", encoding="utf-8") as f:
-        cfg = json.load(f)
-    return [
-        {
-            "key": k,
-            "name": s.get("name", k),
-            "api": s.get("api", ""),
-            "detail": s.get("detail", "-"),
-            "disabled": bool(s.get("disabled", False)),
-            "adult": bool(s.get("adult", False)),
-        }
-        for k, s in cfg.get("api_site", {}).items()
-    ]
-
-
-def load_history():
-    """ä» report.md ä¸­æå–å†å²æ£€æµ‹æ•°æ®(JSON)ã€‚"""
-    if not os.path.exists(REPORT_PATH):
-        return []
-    with open(REPORT_PATH, "r", encoding="utf-8") as f:
-        old = f.read()
-    match = old.split("```json\n", 1)
-    if len(match) < 2:
-        return []
-    try:
-        return json.loads(match[1].split("\n```", 1)[0])
-    except (ValueError, IndexError):
-        return []
-
-
-def run_checks(sources, keyword):
-    """å¹¶å‘æ‰§è¡Œå…¨éƒ¨æºçš„å¥åº· + æœç´¢æ£€æµ‹ã€‚"""
-    def task(src):
-        if src["disabled"]:
-            return {**src, "success": False, "searchStatus": "æ— æ³•æœç´¢"}
-        ok = health_check(src["api"])
-        search = search_test(src["api"], keyword)
-        return {**src, "success": ok, "searchStatus": search}
-
-    results = {}
-    with ThreadPoolExecutor(max_workers=CONCURRENT_LIMIT) as pool:
-        futures = {pool.submit(task, s): s for s in sources}
-        for fut in as_completed(futures):
-            src = futures[fut]
-            try:
-                results[src["key"]] = fut.result()
-            except Exception as exc:
-                results[src["key"]] = {**src, "success": False, "searchStatus": str(exc)}
-    return results
-
-
-def find_history_row(day, src):
-    """åœ¨å†å²è®°å½•ä¸­æŸ¥æ‰¾æŸä¸ªæºï¼šä¼˜å…ˆæŒ‰ keyï¼Œæ—§æ•°æ®å›é€€åˆ° apiã€‚"""
-    rows = day.get("results", [])
-    key = src.get("key")
-    if key:
-        row = next((x for x in rows if x.get("key") == key), None)
-        if row is not None:
-            return row
-    return next((x for x in rows if x.get("api") == src["api"]), None)
-
-
-def compute_stats(sources, history, today_results):
-    """æ±‡æ€»çŠ¶æ€ã€æˆåŠŸç‡ã€è¶‹åŠ¿ä¸æœ€ç»ˆçŠ¶æ€æ ‡è®°ã€‚"""
-    stats = {}
-    for src in sources:
-        key = src["key"]
-        api = src["api"]
-        st = {
-            "key": key, "name": src["name"], "api": api, "detail": src["detail"],
-            "disabled": src["disabled"], "ok": 0, "fail": 0, "trend": "",
-            "searchStatus": "-", "status": "âŒ",
-        }
-
-        if not src["disabled"]:
-            for day in history:
-                row = find_history_row(day, src)
-                if row is None:
-                    continue
-                if row.get("success"):
-                    st["ok"] += 1
-                else:
-                    st["fail"] += 1
-
-            streak = 0
-            for day in reversed(history):
-                row = find_history_row(day, src)
-                if row is None:
-                    break
-                if row.get("success"):
-                    break
-                streak += 1
-
-            total = st["ok"] + st["fail"]
-            st["successRate"] = f"{st['ok'] / total * 100:.1f}%" if total else "-"
-
-            recent = history[-7:]
-            st["trend"] = "".join(
-                "âœ…" if (find_history_row(d, src) or {}).get("success")
-                else "âŒ"
-                for d in recent
-            )
-        else:
-            st["successRate"] = "-"
-            st["trend"] = "ğŸš«" * min(len(history[-7:]), 7)
-
-        latest = today_results.get(key)
-        if latest:
-            st["searchStatus"] = latest["searchStatus"]
-
-        if src["disabled"]:
-            st["status"] = "ğŸš«"
-        elif streak >= WARN_STREAK:
-            st["status"] = "ğŸš¨"
-        elif not latest or not latest["success"]:
-            st["status"] = "âŒ"
-        elif latest["searchStatus"] == "âœ…":
-            st["status"] = "âœ…"
-        else:
-            st["status"] = "âš ï¸"
-
-        stats[key] = st
-    return stats
-
-
-def write_report(sources, history, today_record, stats, keyword, now_str):
-    """ç”Ÿæˆ report.mdã€‚"""
-    lines = [
-        "# æºæ¥å£å¥åº·æ£€æµ‹æŠ¥å‘Š",
-        "",
-        f"æœ€è¿‘æ›´æ–°æ—¶é—´ï¼š{now_str}",
-        "",
-        f"**æ€»æºæ•°:** {len(sources)} | **æ£€æµ‹å…³é”®è¯:** {keyword}",
-        "",
-        "| çŠ¶æ€ | èµ„æºåç§° | åœ°å€ | API | æœç´¢åŠŸèƒ½ | æˆåŠŸæ¬¡æ•° | å¤±è´¥æ¬¡æ•° | æˆåŠŸç‡ | æœ€è¿‘7å¤©è¶‹åŠ¿ |",
-        "|------|---------|-----|-----|---------|---------:|--------:|-------:|--------------|",
-    ]
-    for s in sorted(stats.values(), key=lambda x: STATUS_ORDER.get(x["status"], 9)):
-        detail = f"[Link]({s['detail']})" if s["detail"].startswith("http") else s["detail"]
-        api = f"[Link]({s['api']})"
-        lines.append(
-            f"| {s['status']} | {s['name']} | {detail} | {api} | {s['searchStatus']} "
-            f"| {s['ok']} | {s['fail']} | {s['successRate']} | {s['trend']} |"
-        )
-    lines += [
-        "",
-        "<details>",
-        "<summary>ğŸ“œ ç‚¹å‡»å±•å¼€æŸ¥çœ‹å†å²æ£€æµ‹æ•°æ® (JSON)</summary>",
-        "",
-        "```json",
-        json.dumps(history, ensure_ascii=False, indent=2),
-        "```",
-        "</details>",
-        "",
-    ]
-    with open(REPORT_PATH, "w", encoding="utf-8") as f:
-        f.write("\n".join(lines))
-
-
-def main():
-    warn_duplicates()
-    sources = load_sources()
-    print(f"â³ æ­£åœ¨æ£€æµ‹ {len(sources)} ä¸ªæºï¼ˆå…³é”®è¯: {SEARCH_KEYWORD}ï¼‰...")
-
-    today_results = run_checks(sources, SEARCH_KEYWORD)
-
-    history = load_history()
-    today_record = {
-        "date": time.strftime("%Y-%m-%d"),
-        "keyword": SEARCH_KEYWORD,
-        "results": [
-            {
-                "key": r.get("key"), "api": r["api"], "name": r["name"], "success": r["success"],
-                "searchStatus": r.get("searchStatus", "-"),
-            }
-            for r in today_results.values()
-        ],
-    }
-    history.append(today_record)
-    if len(history) > MAX_DAYS:
-        history = history[-MAX_DAYS:]
-
-    stats = compute_stats(sources, history, today_results)
-
-    now_str = (time.strftime("%Y-%m-%d %H:%M") + " CST")
-    write_report(sources, history, today_record, stats, SEARCH_KEYWORD, now_str)
-
-    ok = sum(1 for s in stats.values() if s["status"] == "âœ…")
-    warn = sum(1 for s in stats.values() if s["status"] == "âš ï¸")
-    bad = sum(1 for s in stats.values() if s["status"] in ("âŒ", "ğŸš¨"))
-    print(f"ğŸ“„ æŠ¥å‘Šå·²ç”Ÿæˆ: {REPORT_PATH}")
-    print(f"ğŸ“Š ç»Ÿè®¡: âœ… {ok} | âš ï¸ {warn} | âŒ/ğŸš¨ {bad}")
-
-
-if __name__ == "__main__":
-    main()
+›Üˆ[ˆ›İÜÈYˆ™Ù]
+˜\HŠHOHÜ˜ÖÈ˜\H—JK›Û™JB‚‚™YˆÛÛ\]WÜİ]ÊÛİ\˜Ù\Ë\İÜKÙ^WÜ™\İ[ÊN‚ˆˆˆ¹¬aù .ùâ­¹  xà y¢$9b§ùã¡øà z-¢ùb¯ù.#¹§ 9îâ9â­¹  y¨!ú+¬8à ˆˆˆ‚ˆİ]ÈHßBˆ›ÜˆÜ˜È[ˆÛİ\˜Ù\Î‚ˆÙ^HHÜ˜ÖÈšÙ^H—BˆİHÂˆšÙ^HˆÙ^K›˜[YHˆÜ˜ÖÈ›˜[YH—K˜\HˆÜ˜ÖÈ˜\H—Kˆ™]Z[ˆÜ˜ÖÈ™]Z[—K™\ØX›YˆÜ˜ÖÈ™\ØX›Y—Kˆ›ÚÈˆ™˜Z[ˆ™[™ˆˆ‹œÙX\˜Úİ]\Èˆ‹H‹ˆœİ]\Èˆ¸§c‹›][˜ŞWÛ\Èˆš][\ÈˆˆB‚ˆYˆ›İÜ˜ÖÈ™\ØX›Y—N‚ˆ›Üˆ^H[ˆ\İÜN‚ˆ›İÈHš[™Ú\İÜWÜ›İÊ^KÜ˜ÊBˆYˆ›İÈ\È›Û™N‚ˆÛÛ[YBˆYˆ›İË™Ù]
+œİXØÙ\ÜÈŠN‚ˆİÈ›ÚÈ—H
+ÏHBˆ[ÙN‚ˆİÈ™˜Z[—H
+ÏHB‚ˆİ™XZÈHˆ›Üˆ^H[ˆ™]™\œÙY
+\İÜJN‚ˆ›İÈHš[™Ú\İÜWÜ›İÊ^KÜ˜ÊBˆYˆ›İÈ\È›Û™HÜˆ›İË™Ù]
+œİXØÙ\ÜÈŠN‚ˆœ™XZÂˆİ™XZÈ
+ÏHB‚ˆİ[HİÈ›ÚÈ—H
+ÈİÈ™˜Z[—BˆİÈœİXØÙ\ÜÔ˜]H—HHˆÜİÉÛÚÉ×HÈİ[
+ˆL‹ŒYŸIHˆYˆİ[[ÙH‹H‚ˆ™XÙ[H\İÜVËMÎ—BˆİÈ™[™—HHˆ‹š›Ú[Šˆ¸§!HˆYˆ
+š[™Ú\İÜWÜ›İÊÜ˜ÊHÜˆßJK™Ù]
+œİXØÙ\ÜÈŠH[ÙH¸§c‚ˆ›Üˆ[ˆ™XÙ[ˆ
+Bˆ[ÙN‚ˆİÈœİXØÙ\ÜÔ˜]H—HH‹H‚ˆİÈ™[™—HH¼'æªÈˆ
+ˆZ[Š[Š\İÜVËMÎ—JKÊB‚ˆ]\İHÙ^WÜ™\İ[Ë™Ù]
+Ù^JBˆYˆ]\İ‚ˆİÈœÙX\˜Úİ]\È—HH]\İ™Ù]
+œÙX\˜Úİ]\È‹‹HŠBˆİÈ›][˜ŞWÛ\È—HH]\İ™Ù]
+›][˜ŞWÛ\È‹
+BˆİÈš][\È—HH]\İ™Ù]
+š][\È‹
+B‚ˆYˆÜ˜ÖÈ™\ØX›Y—N‚ˆİÈœİ]\È—HH¼'æªÈ‚ˆ[Yˆİ™XZÈHĞT“—ÔÕ‘PRÎ‚ˆİÈœİ]\È—HH¼'æª‚ˆ[Yˆ›İ]\İÜˆ›İ]\İÈœİXØÙ\ÜÈ—N‚ˆİÈœİ]\È—HH¸§c‚ˆ[Yˆ]\İÈœÙX\˜Úİ]\È—HOH¸§!H‚ˆİÈœİ]\È—HH¸§!H‚ˆ[ÙN‚ˆİÈœİ]\È—HH¸¦¨;î#È‚‚ˆİ]ÖÚÙ^WHHİˆ™]\›ˆİ]Â‚‚™YˆÜš]WÜ™\Ü
+\İÜKİ]ËÙ^]ÛÜ™›İ×ÜİŠN‚ˆˆˆ¹å'ù¢$™\Ü›Y8à ¹c¡¹cì¹¥l9£k¹å*9.$ùå*9¨!ú+¬9c!z(î{ï#:f,¹«hº)èù§¤9«iù.bxà ˆˆˆ‚ˆ[™\ÈHÂˆˆÈ9®¤9£©ycèù`iyn­ù¨à9­bù¢©ydbˆ‹ˆˆ‹ˆˆ¹§ :/äy¦í9¥¬9¥íºeí;ï&Û›İ×ÜİŸH‹ˆˆ‹ˆˆŠŠ¹ .ù®¤9¥lŠŠˆÛ[Šİ]Ê_H
+Š¹¨à9­bùalúe+º+ãNŠŠˆÚÙ^]ÛÜ™H‹ˆˆ‹ˆŸ9â­¹  H:-a9®¤9d#yéì9g,9g`TH9¤'9í(¹b§ú ïH9níº/çÊ\ÊH:/å9fç¹§hy¥l9¢$9b§ù«(y¥l9i,z-)y«(y¥l9¢$9b§ùã¡È9§ :/äMùi*z-¢ùb¯È‹ˆŸKKKKK_KKKKKKKK_KKKK_KKKK_KKKKKKKK_KKKKKKKKNŸKKKKKKKKNŸKKKKKKKKNŸKKKKKKKNŸKKKKKKNŸKKKKKKKKKKKKK_‹ˆBˆ›ÜˆÈ[ˆÛÜY
+İ]Ë˜[Y\Ê
+KÙ^O[[X™HˆÕUT×ÓÔ‘T‹™Ù]
+Èœİ]\È—KJJN‚ˆ]Z[Hˆ–Ó[š×JÜÖÉÙ]Z[	×_JHˆYˆİŠÖÈ™]Z[—JKœİ\İÚ]
+šŠH[ÙHÖÈ™]Z[—Bˆ\HHˆ–Ó[š×JÜÖÉØ\I×_JH‚ˆ[™\Ë˜\[™
+ˆˆŸÜÖÉÜİ]\É×_HÜÖÉÛ˜[YI×_HÙ]Z[HØ\_HÜÖÉÜÙX\˜Úİ]\É×_H‚ˆˆŸÜÖÉÛ][˜ŞWÛ\É×_HÜÖÉÚ][\É×_HÜÖÉÛÚÉ×_HÜÖÉÙ˜Z[	×_H‚ˆˆŸÜÖÉÜİXØÙ\ÜÔ˜]I×_HÜÖÉİ™[™	×_H‚ˆ
+Bˆ[™\È
+ÏHÂˆˆ‹ˆ]Z[Ïˆ‹ˆİ[[X\O¼'äç9à®yaîùleyo 9§éyç"ùc¡¹cì¹¨à9­bù¥l9£kˆ
+”ÓÓŠOÜİ[[X\Oˆ‹ˆˆ‹ˆTÕÔ–WÔÕT•ˆˆ‹ˆ˜œÛÛˆ‹ˆœÛÛ‹™[\Ê\İÜK[œİ\™WØ\ØÚZOQ˜[ÙK[™[LŠKˆ˜‹ˆˆ‹ˆTÕÔ–WÑS‘ˆÙ]Z[Ïˆ‹ˆˆ‹ˆBˆÚ]Ü[Š‘TÔ•ÔUÈ‹[˜ÛÙ[™ÏH]‹NŠH\È‚ˆ‹Üš]J—ˆ‹š›Ú[Š[™\ÊJB‚‚™YˆXZ[Š
+N‚ˆØ\›—Ù\XØ]\Ê
+BˆÛİ\˜Ù\ÈHØYÜÛİ\˜Ù\Ê
+Bˆš[
+ˆ¸£ìÈ9«hùg*9¨à9­bÈÛ[ŠÛİ\˜Ù\Ê_H9.*¹®¤;ï"9alúe+º+ãNˆÔÑPTÒÒÑVUÓÔ‘{ï"K‹‹ˆŠB‚ˆÙ^WÜ™\İ[ÈH[—ØÚXÚÜÊÛİ\˜Ù\ËÑPTÒÒÑVUÓÔ‘
+B‚ˆ\İÜHHØYÚ\İÜJ
+BˆÙ^WÜ™XÛÜ™HÂˆ™]Hˆ]][YK››İÊÔÕ
+Kœİ™[YJ‰VKI[KIYŠKˆšÙ^]ÛÜ™ˆÑPTÒÒÑVUÓÔ‘ˆœ™\İ[ÈˆÂˆÂˆšÙ^Hˆ‹™Ù]
+šÙ^HŠK˜\Hˆ–È˜\H—K›˜[YHˆ–È›˜[YH—KˆœİXØÙ\ÜÈˆ–ÈœİXØÙ\ÜÈ—KœÙX\˜Úİ]\Èˆ‹™Ù]
+œÙX\˜Úİ]\È‹‹HŠKˆ›][˜ŞWÛ\Èˆ‹™Ù]
+›][˜ŞWÛ\È‹
+Kš][\Èˆ‹™Ù]
+š][\È‹
+KˆBˆ›Üˆˆ[ˆÙ^WÜ™\İ[Ë˜[Y\Ê
+BˆKˆBˆ\İÜK˜\[™
+Ù^WÜ™XÛÜ™
+BˆYˆ[Š\İÜJHˆPVÑVTÎ‚ˆ\İÜHH\İÜVËSPVÑVTÎ—B‚ˆİ]ÈHÛÛ\]WÜİ]ÊÛİ\˜Ù\Ë\İÜKÙ^WÜ™\İ[ÊB‚ˆ›İ×ÜİˆH]][YK››İÊÔÕ
+Kœİ™[YJ‰VKI[KIY	R‰SHŠH
+ÈˆÔÕ‚ˆÜš]WÜ™\Ü
+\İÜKİ]ËÑPTÒÒÑVUÓÔ‘›İ×ÜİŠB‚ˆÚÈHİ[JH›ÜˆÈ[ˆİ]Ë˜[Y\Ê
+HYˆÖÈœİ]\È—HOH¸§!HŠBˆØ\›ˆHİ[JH›ÜˆÈ[ˆİ]Ë˜[Y\Ê
+HYˆÖÈœİ]\È—HOH¸¦¨;î#ÈŠBˆ˜YHİ[JH›ÜˆÈ[ˆİ]Ë˜[Y\Ê
+HYˆÖÈœİ]\È—H[ˆ
+¸§c‹¼'æªŠJBˆš[
+ˆ¼'äá9¢©ydb¹mì¹å'ù¢$ˆÔ‘TÔ•ÔUHŠBˆš[
+ˆ¼'äâˆ9îçú+¨Nˆ8§!HÛÚßH8¦¨;î#ÈİØ\›ŸH8§cü'æªØ˜YHŠB‚‚šYˆ×Û˜[YW×ÈOH—×ÛXZ[—×È‚ˆXZ[Š
+BÊŠxjÇº
