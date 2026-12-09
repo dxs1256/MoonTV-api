@@ -121,11 +121,6 @@
       "api": "https://api.1080zyku.com/inc/api_mac10.php",
       "detail": "https://api.1080zyku.com"
     },
-    "ckzy": {
-      "name": "CK资源",
-      "api": "https://ckzy.me/api.php/provide/vod",
-      "detail": "https://ckzy.me"
-    },
     "yayazy": {
       "name": "丫丫点播",
       "api": "https://cj.yayazy.net/api.php/provide/vod",
@@ -160,16 +155,6 @@
       "name": "閃電资源",
       "api": "https://sdzyapi.com/api.php/provide/vod",
       "detail": "https://sdzyapi.com"
-    },
-    "dadiziy": {
-      "name": "大地资源",
-      "api": "https://dadiapi.com/api.php/provide/vod",
-      "detail": ""
-    },
-    "xiaojiziy": {
-      "name": "小鸡资源",
-      "api": "https://api.xiaojizy.live/provide/vod",
-      "detail": ""
     }
   }
 }
