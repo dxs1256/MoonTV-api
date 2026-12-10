@@ -1,48 +1,48 @@
 # 源接口健康检测报告
 
-最近更新时间：2026-12-10 18:45 CST
+最近更新时间：2026-12-11 00:25 CST
 
 **总源数:** 37 | **检测关键词:** 独自等待
 
 | 状态 | 资源名称 | 地址 | API | 搜索功能 | 延迟(ms) | 返回条数 | 成功次数 | 失败次数 | 成功率 | 最近7天趋势 |
 |------|---------|-----|-----|---------|---------:|---------:|---------:|--------:|-------:|--------------|
-| 🚨 | 飘零资源 | [Link](https://p2100.net) | [Link](https://p2100.net/api.php/provide/vod) | ❌ | 112 | 0 | 0 | 5 | 0.0% | ❌❌❌❌❌❌❌ |
-| 🚨 | 爱短剧 |  | [Link](https://www.aiduanju.cc/) | ❌ | 27 | 0 | 0 | 5 | 0.0% | ❌❌❌❌❌❌❌ |
-| 🚨 | 淘片资源 |  | [Link](https://taopianapi.com/cjapi/sda/vod) | ❌ | 363 | 0 | 0 | 5 | 0.0% | ❌❌❌❌❌❌❌ |
-| 🚨 | 快车资源 |  | [Link](https://caiji.kuaichezy.org/api.php/provide) | ❌ | 147 | 0 | 0 | 5 | 0.0% | ❌❌❌❌❌❌❌ |
-| 🚨 | 优质资源 |  | [Link](https://api.yzzy-api.com/inc/ldg_api_all.php/provide/vod) | ❌ | 222 | 0 | 0 | 5 | 0.0% | ❌❌❌❌❌❌❌ |
-| 🚨 | 七七影视 |  | [Link](https://www.qiqidys.com/api.php/provide/vod/) | ❌ | 27 | 0 | 0 | 5 | 0.0% | ❌❌❌❌❌❌❌ |
-| ✅ | 无尽资源 | [Link](https://wujinzy.com) | [Link](https://api.wujinapi.me/api.php/provide/vod) | ✅ | 556 | 20 | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
-| ✅ | 百度云资源 | [Link](https://bdzy1.com) | [Link](https://api.apibdzy.com/api.php/provide/vod) | ✅ | 231 | 20 | 29 | 1 | 96.7% | ✅❌✅✅✅✅✅ |
-| ⚠️ | 爱奇艺资源 | [Link](https://iqiyizyapi.com) | [Link](https://iqiyizyapi.com/api.php/provide/vod) | 无结果 | 1657 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ⚠️ | 天涯影视 | [Link](https://tyyszy.com) | [Link](https://tyyszy.com/api.php/provide/vod) | ❌ | 339 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ⚠️ | 茅台资源 | [Link](https://mtzy.me) | [Link](https://caiji.maotaizy.cc/api.php/provide/vod) | ❌ | 2248 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | iKun资源 | [Link](https://ikunzy.com) | [Link](https://ikunzyapi.com/api.php/provide/vod) | ✅ | 717 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 猫眼资源 | [Link](https://www.maoyanzy.com) | [Link](https://api.maoyanapi.top/api.php/provide/vod) | ✅ | 1281 | 30 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 极速资源 | [Link](https://jszyapi.com) | [Link](https://jszyapi.com/api.php/provide/vod) | ✅ | 152 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ⚠️ | 魔都资源 | [Link](https://www.moduzy.net) | [Link](https://www.mdzyapi.com/api.php/provide/vod) | 无结果 | 887 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 非凡资源 | [Link](https://cj.ffzyapi.com) | [Link](https://api.ffzyapi.com/api.php/provide/vod) | ✅ | 1188 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 风暴资源 | [Link](https://bfzy.tv) | [Link](https://bfzyapi.com/api.php/provide/vod) | ✅ | 1155 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ⚠️ | 最大资源 | [Link](https://zuida.xyz) | [Link](https://api.zuidapi.com/api.php/provide/vod) | 不匹配 | 333 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 速播资源 | [Link](https://www.subozy.com) | [Link](https://subocaiji.com/api.php/provide/vod) | ✅ | 634 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | U酷影视 | [Link](https://www.ukuzy.com) | [Link](https://api.ukuapi88.com/api.php/provide/vod) | ✅ | 280 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 如意资源 | [Link](https://www.ryzyw.com) | [Link](https://cj.rycjapi.com/api.php/provide/vod) | ✅ | 2356 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 豪华资源 | [Link](https://www.haohuazy.com) | [Link](https://hhzyapi.com/api.php/provide/vod) | ✅ | 300 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 电影天堂 | [Link](http://caiji.dyttzyapi.com) | [Link](http://caiji.dyttzyapi.com/api.php/provide/vod) | ✅ | 514 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 量子资源 | [Link](https://cj.lzcaiji.com) | [Link](https://cj.lzcaiji.com/api.php/provide/vod) | ✅ | 1785 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 360资源 | [Link](https://360zy.com) | [Link](https://360zyzz.com/api.php/provide/vod) | ✅ | 441 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 新浪资源 | [Link](https://xinlangapi.com) | [Link](https://api.xinlangapi.com/xinlangapi.php/provide/vod) | ✅ | 519 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 金鹰点播 | [Link](https://jinyingzy.com) | [Link](https://jyzyapi.com/provide/vod/from/jinyingyun/at/json) | ✅ | 150 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 光速资源 | [Link](https://api.guangsuapi.com) | [Link](https://api.guangsuapi.com/api.php/provide/vod) | ✅ | 127 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 红牛资源 | [Link](https://www.hongniuzy.com) | [Link](https://www.hongniuzy2.com/api.php/provide/vod) | ✅ | 181 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ⚠️ | 1080资源 | [Link](https://api.1080zyku.com) | [Link](https://api.1080zyku.com/inc/api_mac10.php) | 不匹配 | 365 | 20 | 5 | 0 | 100.0% | ❌❌✅✅✅✅✅ |
-| ⚠️ | 丫丫点播 | [Link](https://cj.yayazy.net) | [Link](https://cj.yayazy.net/api.php/provide/vod) | ❌ | 292 | 20 | 5 | 0 | 100.0% | ❌❌✅✅✅✅✅ |
-| ⚠️ | 樱花资源 |  | [Link](https://m3u8.apiyhzy.com/api.php/provide/vod) | ❌ | 662 | 20 | 5 | 0 | 100.0% | ❌❌✅✅✅✅✅ |
-| ⚠️ | 步步高资源 |  | [Link](https://api.yparse.com/api/json) | ❌ | 1544 | 20 | 5 | 0 | 100.0% | ❌❌✅✅✅✅✅ |
-| ⚠️ | 牛牛点播 | [Link](https://api.niuniuzy.me) | [Link](https://api.niuniuzy.me/api.php/provide/vod) | ❌ | 309 | 20 | 5 | 0 | 100.0% | ❌❌✅✅✅✅✅ |
-| ⚠️ | 索尼资源 |  | [Link](https://suoniapi.com/api.php/provide/vod) | ❌ | 327 | 20 | 5 | 0 | 100.0% | ❌❌✅✅✅✅✅ |
-| ✅ | 虎牙资源 | [Link](https://www.huyaapi.com) | [Link](https://www.huyaapi.com/api.php/provide/vod) | ✅ | 440 | 20 | 5 | 0 | 100.0% | ❌❌✅✅✅✅✅ |
-| ⚠️ | 閃電资源 | [Link](https://sdzyapi.com) | [Link](https://sdzyapi.com/api.php/provide/vod) | ❌ | 308 | 20 | 5 | 0 | 100.0% | ❌❌✅✅✅✅✅ |
+| 🚨 | 飘零资源 | [Link](https://p2100.net) | [Link](https://p2100.net/api.php/provide/vod) | ❌ | 93 | 0 | 0 | 6 | 0.0% | ❌❌❌❌❌❌❌ |
+| 🚨 | 爱短剧 |  | [Link](https://www.aiduanju.cc/) | ❌ | 22 | 0 | 0 | 6 | 0.0% | ❌❌❌❌❌❌❌ |
+| 🚨 | 淘片资源 |  | [Link](https://taopianapi.com/cjapi/sda/vod) | ❌ | 394 | 0 | 0 | 6 | 0.0% | ❌❌❌❌❌❌❌ |
+| 🚨 | 快车资源 |  | [Link](https://caiji.kuaichezy.org/api.php/provide) | ❌ | 169 | 0 | 0 | 6 | 0.0% | ❌❌❌❌❌❌❌ |
+| 🚨 | 优质资源 |  | [Link](https://api.yzzy-api.com/inc/ldg_api_all.php/provide/vod) | ❌ | 486 | 0 | 0 | 6 | 0.0% | ❌❌❌❌❌❌❌ |
+| 🚨 | 七七影视 |  | [Link](https://www.qiqidys.com/api.php/provide/vod/) | ❌ | 25 | 0 | 0 | 6 | 0.0% | ❌❌❌❌❌❌❌ |
+| ✅ | 无尽资源 | [Link](https://wujinzy.com) | [Link](https://api.wujinapi.me/api.php/provide/vod) | ✅ | 724 | 20 | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
+| ✅ | 百度云资源 | [Link](https://bdzy1.com) | [Link](https://api.apibdzy.com/api.php/provide/vod) | ✅ | 349 | 20 | 29 | 1 | 96.7% | ❌✅✅✅✅✅✅ |
+| ⚠️ | 爱奇艺资源 | [Link](https://iqiyizyapi.com) | [Link](https://iqiyizyapi.com/api.php/provide/vod) | 无结果 | 1526 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ⚠️ | 天涯影视 | [Link](https://tyyszy.com) | [Link](https://tyyszy.com/api.php/provide/vod) | ❌ | 397 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ⚠️ | 茅台资源 | [Link](https://mtzy.me) | [Link](https://caiji.maotaizy.cc/api.php/provide/vod) | ❌ | 1468 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | iKun资源 | [Link](https://ikunzy.com) | [Link](https://ikunzyapi.com/api.php/provide/vod) | ✅ | 376 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 猫眼资源 | [Link](https://www.maoyanzy.com) | [Link](https://api.maoyanapi.top/api.php/provide/vod) | ✅ | 1274 | 30 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 极速资源 | [Link](https://jszyapi.com) | [Link](https://jszyapi.com/api.php/provide/vod) | ✅ | 404 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ⚠️ | 魔都资源 | [Link](https://www.moduzy.net) | [Link](https://www.mdzyapi.com/api.php/provide/vod) | 无结果 | 442 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 非凡资源 | [Link](https://cj.ffzyapi.com) | [Link](https://api.ffzyapi.com/api.php/provide/vod) | ✅ | 2128 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 风暴资源 | [Link](https://bfzy.tv) | [Link](https://bfzyapi.com/api.php/provide/vod) | ✅ | 1027 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ⚠️ | 最大资源 | [Link](https://zuida.xyz) | [Link](https://api.zuidapi.com/api.php/provide/vod) | 不匹配 | 461 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 速播资源 | [Link](https://www.subozy.com) | [Link](https://subocaiji.com/api.php/provide/vod) | ✅ | 518 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | U酷影视 | [Link](https://www.ukuzy.com) | [Link](https://api.ukuapi88.com/api.php/provide/vod) | ✅ | 347 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 如意资源 | [Link](https://www.ryzyw.com) | [Link](https://cj.rycjapi.com/api.php/provide/vod) | ✅ | 4132 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 豪华资源 | [Link](https://www.haohuazy.com) | [Link](https://hhzyapi.com/api.php/provide/vod) | ✅ | 898 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 电影天堂 | [Link](http://caiji.dyttzyapi.com) | [Link](http://caiji.dyttzyapi.com/api.php/provide/vod) | ✅ | 712 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 量子资源 | [Link](https://cj.lzcaiji.com) | [Link](https://cj.lzcaiji.com/api.php/provide/vod) | ✅ | 2694 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 360资源 | [Link](https://360zy.com) | [Link](https://360zyzz.com/api.php/provide/vod) | ✅ | 529 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 新浪资源 | [Link](https://xinlangapi.com) | [Link](https://api.xinlangapi.com/xinlangapi.php/provide/vod) | ✅ | 591 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 金鹰点播 | [Link](https://jinyingzy.com) | [Link](https://jyzyapi.com/provide/vod/from/jinyingyun/at/json) | ✅ | 232 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 光速资源 | [Link](https://api.guangsuapi.com) | [Link](https://api.guangsuapi.com/api.php/provide/vod) | ✅ | 273 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 红牛资源 | [Link](https://www.hongniuzy.com) | [Link](https://www.hongniuzy2.com/api.php/provide/vod) | ✅ | 319 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ⚠️ | 1080资源 | [Link](https://api.1080zyku.com) | [Link](https://api.1080zyku.com/inc/api_mac10.php) | 不匹配 | 809 | 20 | 6 | 0 | 100.0% | ❌✅✅✅✅✅✅ |
+| ⚠️ | 丫丫点播 | [Link](https://cj.yayazy.net) | [Link](https://cj.yayazy.net/api.php/provide/vod) | ❌ | 455 | 20 | 6 | 0 | 100.0% | ❌✅✅✅✅✅✅ |
+| ⚠️ | 樱花资源 |  | [Link](https://m3u8.apiyhzy.com/api.php/provide/vod) | ❌ | 390 | 20 | 6 | 0 | 100.0% | ❌✅✅✅✅✅✅ |
+| ⚠️ | 步步高资源 |  | [Link](https://api.yparse.com/api/json) | ❌ | 1477 | 20 | 6 | 0 | 100.0% | ❌✅✅✅✅✅✅ |
+| ⚠️ | 牛牛点播 | [Link](https://api.niuniuzy.me) | [Link](https://api.niuniuzy.me/api.php/provide/vod) | ❌ | 513 | 20 | 6 | 0 | 100.0% | ❌✅✅✅✅✅✅ |
+| ⚠️ | 索尼资源 |  | [Link](https://suoniapi.com/api.php/provide/vod) | ❌ | 466 | 20 | 6 | 0 | 100.0% | ❌✅✅✅✅✅✅ |
+| ✅ | 虎牙资源 | [Link](https://www.huyaapi.com) | [Link](https://www.huyaapi.com/api.php/provide/vod) | ✅ | 596 | 20 | 6 | 0 | 100.0% | ❌✅✅✅✅✅✅ |
+| ⚠️ | 閃電资源 | [Link](https://sdzyapi.com) | [Link](https://sdzyapi.com/api.php/provide/vod) | ❌ | 381 | 20 | 6 | 0 | 100.0% | ❌✅✅✅✅✅✅ |
 
 <details>
 <summary>📜 点击展开查看历史检测数据 (JSON)</summary>
@@ -51,173 +51,6 @@
 
 ```json
 [
-  {
-    "date": "2026-11-20",
-    "keyword": "独自等待",
-    "results": [
-      {
-        "key": "jisuzy",
-        "api": "https://jszyapi.com/api.php/provide/vod",
-        "name": "极速资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "moduzy",
-        "api": "https://www.mdzyapi.com/api.php/provide/vod",
-        "name": "魔都资源",
-        "success": true,
-        "searchStatus": "无结果"
-      },
-      {
-        "key": "zuidazy",
-        "api": "https://api.zuidapi.com/api.php/provide/vod",
-        "name": "最大资源",
-        "success": true,
-        "searchStatus": "不匹配"
-      },
-      {
-        "key": "fengyunzy",
-        "api": "https://bfzyapi.com/api.php/provide/vod",
-        "name": "风暴资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "ikunzy",
-        "api": "https://ikunzyapi.com/api.php/provide/vod",
-        "name": "iKun资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "tyyszy",
-        "api": "https://tyyszy.com/api.php/provide/vod",
-        "name": "天涯影视",
-        "success": true,
-        "searchStatus": "❌"
-      },
-      {
-        "key": "ukuzy",
-        "api": "https://api.ukuapi88.com/api.php/provide/vod",
-        "name": "U酷影视",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "maoyanzy",
-        "api": "https://api.maoyanapi.top/api.php/provide/vod",
-        "name": "猫眼资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "wujinzy",
-        "api": "https://api.wujinapi.me/api.php/provide/vod",
-        "name": "无尽资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "mtzyme",
-        "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
-        "name": "茅台资源",
-        "success": true,
-        "searchStatus": "❌"
-      },
-      {
-        "key": "subozy",
-        "api": "https://subocaiji.com/api.php/provide/vod",
-        "name": "速播资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "haohuazy",
-        "api": "https://hhzyapi.com/api.php/provide/vod",
-        "name": "豪华资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "feifanzy",
-        "api": "https://api.ffzyapi.com/api.php/provide/vod",
-        "name": "非凡资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "dyttzy",
-        "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-        "name": "电影天堂",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "guangsuapi",
-        "api": "https://api.guangsuapi.com/api.php/provide/vod",
-        "name": "光速资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "xinlangapi",
-        "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
-        "name": "新浪资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "jinyingzy",
-        "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-        "name": "金鹰点播",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "360zyzz",
-        "api": "https://360zyzz.com/api.php/provide/vod",
-        "name": "360 资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "hongniuzy",
-        "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-        "name": "红牛资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "bdzy1",
-        "api": "https://api.apibdzy.com/api.php/provide/vod",
-        "name": "百度云zy",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "iqiyizy",
-        "api": "https://iqiyizyapi.com/api.php/provide/vod",
-        "name": "爱奇艺资源",
-        "success": true,
-        "searchStatus": "无结果"
-      },
-      {
-        "key": "lzcaiji",
-        "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-        "name": "量子资源",
-        "success": true,
-        "searchStatus": "✅"
-      },
-      {
-        "key": "ruyizy",
-        "api": "https://cj.rycjapi.com/api.php/provide/vod",
-        "name": "如意资源",
-        "success": true,
-        "searchStatus": "✅"
-      }
-    ]
-  },
   {
     "date": "2026-11-21",
     "keyword": "独自等待",
@@ -6561,6 +6394,345 @@
         "success": false,
         "searchStatus": "❌",
         "latency_ms": 222,
+        "items": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "keyword": "独自等待",
+    "results": [
+      {
+        "key": "jisuzy",
+        "api": "https://jszyapi.com/api.php/provide/vod",
+        "name": "极速资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 404,
+        "items": 20
+      },
+      {
+        "key": "moduzy",
+        "api": "https://www.mdzyapi.com/api.php/provide/vod",
+        "name": "魔都资源",
+        "success": true,
+        "searchStatus": "无结果",
+        "latency_ms": 442,
+        "items": 20
+      },
+      {
+        "key": "zuidazy",
+        "api": "https://api.zuidapi.com/api.php/provide/vod",
+        "name": "最大资源",
+        "success": true,
+        "searchStatus": "不匹配",
+        "latency_ms": 461,
+        "items": 20
+      },
+      {
+        "key": "ikunzy",
+        "api": "https://ikunzyapi.com/api.php/provide/vod",
+        "name": "iKun资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 376,
+        "items": 20
+      },
+      {
+        "key": "fengyunzy",
+        "api": "https://bfzyapi.com/api.php/provide/vod",
+        "name": "风暴资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 1027,
+        "items": 20
+      },
+      {
+        "key": "subozy",
+        "api": "https://subocaiji.com/api.php/provide/vod",
+        "name": "速播资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 518,
+        "items": 20
+      },
+      {
+        "key": "ukuzy",
+        "api": "https://api.ukuapi88.com/api.php/provide/vod",
+        "name": "U酷影视",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 347,
+        "items": 20
+      },
+      {
+        "key": "tyyszy",
+        "api": "https://tyyszy.com/api.php/provide/vod",
+        "name": "天涯影视",
+        "success": true,
+        "searchStatus": "❌",
+        "latency_ms": 397,
+        "items": 20
+      },
+      {
+        "key": "mtzyme",
+        "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+        "name": "茅台资源",
+        "success": true,
+        "searchStatus": "❌",
+        "latency_ms": 1468,
+        "items": 20
+      },
+      {
+        "key": "maoyanzy",
+        "api": "https://api.maoyanapi.top/api.php/provide/vod",
+        "name": "猫眼资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 1274,
+        "items": 30
+      },
+      {
+        "key": "dyttzy",
+        "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+        "name": "电影天堂",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 712,
+        "items": 20
+      },
+      {
+        "key": "iqiyizy",
+        "api": "https://iqiyizyapi.com/api.php/provide/vod",
+        "name": "爱奇艺资源",
+        "success": true,
+        "searchStatus": "无结果",
+        "latency_ms": 1526,
+        "items": 20
+      },
+      {
+        "key": "jinyingzy",
+        "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+        "name": "金鹰点播",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 232,
+        "items": 20
+      },
+      {
+        "key": "feifanzy",
+        "api": "https://api.ffzyapi.com/api.php/provide/vod",
+        "name": "非凡资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 2128,
+        "items": 20
+      },
+      {
+        "key": "haohuazy",
+        "api": "https://hhzyapi.com/api.php/provide/vod",
+        "name": "豪华资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 898,
+        "items": 20
+      },
+      {
+        "key": "xinlangapi",
+        "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+        "name": "新浪资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 591,
+        "items": 20
+      },
+      {
+        "key": "hongniuzy",
+        "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+        "name": "红牛资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 319,
+        "items": 20
+      },
+      {
+        "key": "guangsuapi",
+        "api": "https://api.guangsuapi.com/api.php/provide/vod",
+        "name": "光速资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 273,
+        "items": 20
+      },
+      {
+        "key": "360zyzz",
+        "api": "https://360zyzz.com/api.php/provide/vod",
+        "name": "360资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 529,
+        "items": 20
+      },
+      {
+        "key": "bdzy1",
+        "api": "https://api.apibdzy.com/api.php/provide/vod",
+        "name": "百度云资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 349,
+        "items": 20
+      },
+      {
+        "key": "apiyhzy",
+        "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+        "name": "樱花资源",
+        "success": true,
+        "searchStatus": "❌",
+        "latency_ms": 390,
+        "items": 20
+      },
+      {
+        "key": "1080zyku",
+        "api": "https://api.1080zyku.com/inc/api_mac10.php",
+        "name": "1080资源",
+        "success": true,
+        "searchStatus": "不匹配",
+        "latency_ms": 809,
+        "items": 20
+      },
+      {
+        "key": "p2100",
+        "api": "https://p2100.net/api.php/provide/vod",
+        "name": "飘零资源",
+        "success": false,
+        "searchStatus": "❌",
+        "latency_ms": 93,
+        "items": 0
+      },
+      {
+        "key": "yparse",
+        "api": "https://api.yparse.com/api/json",
+        "name": "步步高资源",
+        "success": true,
+        "searchStatus": "❌",
+        "latency_ms": 1477,
+        "items": 20
+      },
+      {
+        "key": "yayazy",
+        "api": "https://cj.yayazy.net/api.php/provide/vod",
+        "name": "丫丫点播",
+        "success": true,
+        "searchStatus": "❌",
+        "latency_ms": 455,
+        "items": 20
+      },
+      {
+        "key": "huyaapi",
+        "api": "https://www.huyaapi.com/api.php/provide/vod",
+        "name": "虎牙资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 596,
+        "items": 20
+      },
+      {
+        "key": "niuniuzy",
+        "api": "https://api.niuniuzy.me/api.php/provide/vod",
+        "name": "牛牛点播",
+        "success": true,
+        "searchStatus": "❌",
+        "latency_ms": 513,
+        "items": 20
+      },
+      {
+        "key": "wujinzy",
+        "api": "https://api.wujinapi.me/api.php/provide/vod",
+        "name": "无尽资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 724,
+        "items": 20
+      },
+      {
+        "key": "suoniapi",
+        "api": "https://suoniapi.com/api.php/provide/vod",
+        "name": "索尼资源",
+        "success": true,
+        "searchStatus": "❌",
+        "latency_ms": 466,
+        "items": 20
+      },
+      {
+        "key": "taopian",
+        "api": "https://taopianapi.com/cjapi/sda/vod",
+        "name": "淘片资源",
+        "success": false,
+        "searchStatus": "❌",
+        "latency_ms": 394,
+        "items": 0
+      },
+      {
+        "key": "lzcaiji",
+        "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+        "name": "量子资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 2694,
+        "items": 20
+      },
+      {
+        "key": "ruyizy",
+        "api": "https://cj.rycjapi.com/api.php/provide/vod",
+        "name": "如意资源",
+        "success": true,
+        "searchStatus": "✅",
+        "latency_ms": 4132,
+        "items": 20
+      },
+      {
+        "key": "sdzyapi",
+        "api": "https://sdzyapi.com/api.php/provide/vod",
+        "name": "閃電资源",
+        "success": true,
+        "searchStatus": "❌",
+        "latency_ms": 381,
+        "items": 20
+      },
+      {
+        "key": "aiduanjucc",
+        "api": "https://www.aiduanju.cc/",
+        "name": "爱短剧",
+        "success": false,
+        "searchStatus": "❌",
+        "latency_ms": 22,
+        "items": 0
+      },
+      {
+        "key": "qiqiqiqi",
+        "api": "https://www.qiqidys.com/api.php/provide/vod/",
+        "name": "七七影视",
+        "success": false,
+        "searchStatus": "❌",
+        "latency_ms": 25,
+        "items": 0
+      },
+      {
+        "key": "kauicheziyuan",
+        "api": "https://caiji.kuaichezy.org/api.php/provide",
+        "name": "快车资源",
+        "success": false,
+        "searchStatus": "❌",
+        "latency_ms": 169,
+        "items": 0
+      },
+      {
+        "key": "youzhidianying",
+        "api": "https://api.yzzy-api.com/inc/ldg_api_all.php/provide/vod",
+        "name": "优质资源",
+        "success": false,
+        "searchStatus": "❌",
+        "latency_ms": 486,
         "items": 0
       }
     ]
