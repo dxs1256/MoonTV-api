@@ -12,6 +12,8 @@
 | 🚨 | 快车资源 |  | [Link](https://caiji.kuaichezy.org/api.php/provide) | ❌ | 177 | 0 | 0 | 4 | 0.0% | ❌❌❌❌❌❌❌ |
 | 🚨 | 优质资源 |  | [Link](https://api.yzzy-api.com/inc/ldg_api_all.php/provide/vod) | ❌ | 483 | 0 | 0 | 4 | 0.0% | ❌❌❌❌❌❌❌ |
 | 🚨 | 七七影视 |  | [Link](https://www.qiqidys.com/api.php/provide/vod/) | ❌ | 57 | 0 | 0 | 4 | 0.0% | ❌❌❌❌❌❌❌ |
+| ✅ | 无尽资源 | [Link](https://wujinzy.com) | [Link](https://api.wujinapi.me/api.php/provide/vod) | ✅ | 210 | 20 | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
+| ✅ | 百度云资源 | [Link](https://bdzy1.com) | [Link](https://api.apibdzy.com/api.php/provide/vod) | ✅ | 316 | 20 | 29 | 1 | 96.7% | ✅✅❌✅✅✅✅ |
 | ⚠️ | 爱奇艺资源 | [Link](https://iqiyizyapi.com) | [Link](https://iqiyizyapi.com/api.php/provide/vod) | 无结果 | 3757 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ⚠️ | 天涯影视 | [Link](https://tyyszy.com) | [Link](https://tyyszy.com/api.php/provide/vod) | ❌ | 330 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ⚠️ | 茅台资源 | [Link](https://mtzy.me) | [Link](https://caiji.maotaizy.cc/api.php/provide/vod) | ❌ | 2204 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
@@ -29,7 +31,6 @@
 | ✅ | 极速资源 | [Link](https://jszyapi.com) | [Link](https://jszyapi.com/api.php/provide/vod) | ✅ | 235 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 非凡资源 | [Link](https://cj.ffzyapi.com) | [Link](https://api.ffzyapi.com/api.php/provide/vod) | ✅ | 1309 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 风暴资源 | [Link](https://bfzy.tv) | [Link](https://bfzyapi.com/api.php/provide/vod) | ✅ | 1216 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 无尽资源 | [Link](https://wujinzy.com) | [Link](https://api.wujinapi.me/api.php/provide/vod) | ✅ | 210 | 20 | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 速播资源 | [Link](https://www.subozy.com) | [Link](https://subocaiji.com/api.php/provide/vod) | ✅ | 858 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | U酷影视 | [Link](https://www.ukuzy.com) | [Link](https://api.ukuapi88.com/api.php/provide/vod) | ✅ | 308 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 如意资源 | [Link](https://www.ryzyw.com) | [Link](https://cj.rycjapi.com/api.php/provide/vod) | ✅ | 2140 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
@@ -41,7 +42,6 @@
 | ✅ | 金鹰点播 | [Link](https://jinyingzy.com) | [Link](https://jyzyapi.com/provide/vod/from/jinyingyun/at/json) | ✅ | 179 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 光速资源 | [Link](https://api.guangsuapi.com) | [Link](https://api.guangsuapi.com/api.php/provide/vod) | ✅ | 231 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 红牛资源 | [Link](https://www.hongniuzy.com) | [Link](https://www.hongniuzy2.com/api.php/provide/vod) | ✅ | 305 | 20 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 百度云资源 | [Link](https://bdzy1.com) | [Link](https://api.apibdzy.com/api.php/provide/vod) | ✅ | 316 | 20 | 29 | 1 | 96.7% | ✅✅❌✅✅✅✅ |
 | ✅ | 虎牙资源 | [Link](https://www.huyaapi.com) | [Link](https://www.huyaapi.com/api.php/provide/vod) | ✅ | 220 | 20 | 4 | 0 | 100.0% | ❌❌❌✅✅✅✅ |
 
 <details>
@@ -900,7 +900,7 @@
       {
         "key": "zuidazy",
         "api": "https://api.zuidapi.com/api.php/provide/vod",
-        "name": "最大资源",
+        "name": "���大资源",
         "success": true,
         "searchStatus": "不匹配"
       },
