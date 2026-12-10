@@ -300,6 +300,14 @@ def compute_stats(sources, history, today_results):
     return stats
 
 
+def _success_rate_value(stat):
+    """成功率转数字，用于表格按成功率从低到高排序；'-'（已禁用，无数据）排最后。"""
+    try:
+        return float(str(stat["successRate"]).rstrip("%"))
+    except (TypeError, ValueError):
+        return float("inf")
+
+
 def write_report(history, stats, keyword, now_str):
     """生成 report.md。历史数据用专用标记包裹，防止解析歧义。"""
     lines = [
@@ -312,7 +320,7 @@ def write_report(history, stats, keyword, now_str):
         "| 状态 | 资源名称 | 地址 | API | 搜索功能 | 延迟(ms) | 返回条数 | 成功次数 | 失败次数 | 成功率 | 最近7天趋势 |",
         "|------|---------|-----|-----|---------|---------:|---------:|---------:|--------:|-------:|--------------|",
     ]
-    for s in sorted(stats.values(), key=lambda x: STATUS_ORDER.get(x["status"], 9)):
+    for s in sorted(stats.values(), key=_success_rate_value):
         detail = f"[Link]({s['detail']})" if str(s["detail"]).startswith("http") else s["detail"]
         api = f"[Link]({s['api']})"
         lines.append(
