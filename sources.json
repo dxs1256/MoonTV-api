@@ -155,36 +155,6 @@
       "name": "閃電资源",
       "api": "https://sdzyapi.com/api.php/provide/vod",
       "detail": "https://sdzyapi.com"
-    },
-    "p2100": {
-      "name": "飘零资源",
-      "api": "https://p2100.net/api.php/provide/vod",
-      "detail": "https://p2100.net"
-    },
-    "aiduanjucc": {
-      "name": "爱短剧",
-      "api": "https://www.aiduanju.cc/",
-      "detail": ""
-    },
-    "taopian": {
-      "name": "淘片资源",
-      "api": "https://taopianapi.com/cjapi/sda/vod",
-      "detail": ""
-    },
-    "kauicheziyuan": {
-      "name": "快车资源",
-      "api": "https://caiji.kuaichezy.org/api.php/provide",
-      "detail": ""
-    },
-    "youzhidianying": {
-      "name": "优质资源",
-      "api": "https://api.yzzy-api.com/inc/ldg_api_all.php/provide/vod",
-      "detail": ""
-    },
-    "qiqiqiqi": {
-      "name": "七七影视",
-      "api": "https://www.qiqidys.com/api.php/provide/vod/",
-      "detail": ""
     }
   }
 }
