@@ -21,11 +21,6 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod",
       "detail": "https://ikunzy.com"
     },
-    "maoyanzy": {
-      "name": "猫眼资源",
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "detail": "https://www.maoyanzy.com"
-    },
     "jisuzy": {
       "name": "极速资源",
       "api": "https://jszyapi.com/api.php/provide/vod",
@@ -45,11 +40,6 @@
       "name": "风暴资源",
       "api": "https://bfzyapi.com/api.php/provide/vod",
       "detail": "https://bfzy.tv"
-    },
-    "zuidazy": {
-      "name": "最大资源",
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "detail": "https://zuida.xyz"
     },
     "wujinzy": {
       "name": "无尽资源",
