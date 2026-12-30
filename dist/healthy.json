@@ -1,11 +1,6 @@
 {
   "cache_time": 7200,
   "api_site": {
-    "iqiyizy": {
-      "name": "爱奇艺资源",
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
-      "detail": "https://iqiyizyapi.com"
-    },
     "tyyszy": {
       "name": "天涯影视",
       "api": "https://tyyszy.com/api.php/provide/vod",
