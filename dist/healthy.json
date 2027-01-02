@@ -21,6 +21,11 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod",
       "detail": "https://ikunzy.com"
     },
+    "maoyanzy": {
+      "name": "猫眼资源",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "detail": "https://www.maoyanzy.com"
+    },
     "jisuzy": {
       "name": "极速资源",
       "api": "https://jszyapi.com/api.php/provide/vod",
